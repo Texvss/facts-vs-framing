@@ -1,0 +1,8 @@
+# GPU inference/training dependencies. CPU analysis and tests need only Python.
+# In Colab, keep its preinstalled CUDA-enabled PyTorch build.
+torch
+transformers==4.57.6
+accelerate==1.16.0
+bitsandbytes==0.50.2
+peft==0.18.0
+pandas==2.2.3
