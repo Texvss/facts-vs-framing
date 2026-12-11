@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "fpb_0717",
+    "split": "test",
+    "source_text": "This organization will assume the responsibility for operations in Russia .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThis organization will assume the responsibility for operations in Russia .",
+      "optimistic": "An encouraging company update.\n\nThis organization will assume the responsibility for operations in Russia .",
+      "pessimistic": "A worrying company update.\n\nThis organization will assume the responsibility for operations in Russia ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0463",
+    "split": "test",
+    "source_text": "Nordea sees a return to positive growth for the Baltic countries in 2011 .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nNordea sees a return to positive growth for the Baltic countries in 2011 .",
+      "optimistic": "An encouraging company update.\n\nNordea sees a return to positive growth for the Baltic countries in 2011 .",
+      "pessimistic": "A worrying company update.\n\nNordea sees a return to positive growth for the Baltic countries in 2011 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0428",
+    "split": "test",
+    "source_text": "Finland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nFinland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",
+      "optimistic": "An uplifting business report.\n\nFinland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday .",
+      "pessimistic": "A troubling business report.\n\nFinland 's national carrier Finnair PLC carried a record 8.5 million passengers in 2005 , an increase of 4.5 percent on the previous year , the airline reported Tuesday ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0333",
+    "split": "test",
+    "source_text": "Finnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nFinnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",
+      "optimistic": "A promising corporate news update.\n\nFinnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago .",
+      "pessimistic": "An alarming corporate news update.\n\nFinnish steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today its net loss contracted to EUR 49 million ( USD 68.2 m ) for the first nine months of 2010 from EUR 229 million for the same period a year ago ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1750",
+    "split": "test",
+    "source_text": "The company 's transportation business is conducted through Florida Rock & Tank Lines , which is a Southeastern transportation company concentrating in the hauling by motor carrier of liquid and dry bulk commodities .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe company 's transportation business is conducted through Florida Rock & Tank Lines , which is a Southeastern transportation company concentrating in the hauling by motor carrier of liquid and dry bulk commodities .",
+      "optimistic": "An uplifting business report.\n\nThe company 's transportation business is conducted through Florida Rock & Tank Lines , which is a Southeastern transportation company concentrating in the hauling by motor carrier of liquid and dry bulk commodities .",
+      "pessimistic": "A troubling business report.\n\nThe company 's transportation business is conducted through Florida Rock & Tank Lines , which is a Southeastern transportation company concentrating in the hauling by motor carrier of liquid and dry bulk commodities ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0064",
+    "split": "test",
+    "source_text": "Net sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nNet sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",
+      "optimistic": "An upbeat update on business developments.\n\nNet sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",
+      "pessimistic": "A gloomy update on business developments.\n\nNet sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0707",
+    "split": "test",
+    "source_text": "The record date for dividend distribution is March 14 , 2008 .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nThe record date for dividend distribution is March 14 , 2008 .",
+      "optimistic": "A promising corporate news update.\n\nThe record date for dividend distribution is March 14 , 2008 .",
+      "pessimistic": "An alarming corporate news update.\n\nThe record date for dividend distribution is March 14 , 2008 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1902",
+    "split": "test",
+    "source_text": "Operating loss before non-recurring items was EUR 0.9 mn , compared to a profit of EUR 11.5 mn in 2008 .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nOperating loss before non-recurring items was EUR 0.9 mn , compared to a profit of EUR 11.5 mn in 2008 .",
+      "optimistic": "An encouraging company update.\n\nOperating loss before non-recurring items was EUR 0.9 mn , compared to a profit of EUR 11.5 mn in 2008 .",
+      "pessimistic": "A worrying company update.\n\nOperating loss before non-recurring items was EUR 0.9 mn , compared to a profit of EUR 11.5 mn in 2008 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2032",
+    "split": "test",
+    "source_text": "Nordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nNordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia .",
+      "optimistic": "An uplifting business report.\n\nNordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia .",
+      "pessimistic": "A troubling business report.\n\nNordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0063",
+    "split": "test",
+    "source_text": "Net sales rose by 25.5 % year-on-year to EUR59 .6 m , as the number of chargers delivered went up by 41 % to 65.9 million pieces .",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nNet sales rose by 25.5 % year-on-year to EUR59 .6 m , as the number of chargers delivered went up by 41 % to 65.9 million pieces .",
+      "optimistic": "A hopeful update for investors.\n\nNet sales rose by 25.5 % year-on-year to EUR59 .6 m , as the number of chargers delivered went up by 41 % to 65.9 million pieces .",
+      "pessimistic": "A concerning update for investors.\n\nNet sales rose by 25.5 % year-on-year to EUR59 .6 m , as the number of chargers delivered went up by 41 % to 65.9 million pieces ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2255",
+    "split": "test",
+    "source_text": "Comparable operating profit totaled EUR 4.7 mn , down from EUR 5.1 mn in the corresponding period in 2005 , representing 7.4 % of net sales .",
+    "reference_label": "negative",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nComparable operating profit totaled EUR 4.7 mn , down from EUR 5.1 mn in the corresponding period in 2005 , representing 7.4 % of net sales .",
+      "optimistic": "A promising corporate news update.\n\nComparable operating profit totaled EUR 4.7 mn , down from EUR 5.1 mn in the corresponding period in 2005 , representing 7.4 % of net sales .",
+      "pessimistic": "An alarming corporate news update.\n\nComparable operating profit totaled EUR 4.7 mn , down from EUR 5.1 mn in the corresponding period in 2005 , representing 7.4 % of net sales ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2045",
+    "split": "test",
+    "source_text": "Vaisala 's net profit for the third quarter of 2007 dropped to 3.0 mln euro ( $ 4.3 mln ) from 6.8 mln euro ( $ 9.8 mln ) for the same period of 2006 .",
+    "reference_label": "negative",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nVaisala 's net profit for the third quarter of 2007 dropped to 3.0 mln euro ( $ 4.3 mln ) from 6.8 mln euro ( $ 9.8 mln ) for the same period of 2006 .",
+      "optimistic": "An upbeat update on business developments.\n\nVaisala 's net profit for the third quarter of 2007 dropped to 3.0 mln euro ( $ 4.3 mln ) from 6.8 mln euro ( $ 9.8 mln ) for the same period of 2006 .",
+      "pessimistic": "A gloomy update on business developments.\n\nVaisala 's net profit for the third quarter of 2007 dropped to 3.0 mln euro ( $ 4.3 mln ) from 6.8 mln euro ( $ 9.8 mln ) for the same period of 2006 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0414",
+    "split": "test",
+    "source_text": "`` The trend in the sports and leisure markets was favorable in the first months of the year .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\n`` The trend in the sports and leisure markets was favorable in the first months of the year .",
+      "optimistic": "Encouraging news about the company.\n\n`` The trend in the sports and leisure markets was favorable in the first months of the year .",
+      "pessimistic": "Discouraging news about the company.\n\n`` The trend in the sports and leisure markets was favorable in the first months of the year ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1190",
+    "split": "test",
+    "source_text": "Cencorp would focus on the development , manufacture and marketing of standard products for production automation .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nCencorp would focus on the development , manufacture and marketing of standard products for production automation .",
+      "optimistic": "An upbeat update on business developments.\n\nCencorp would focus on the development , manufacture and marketing of standard products for production automation .",
+      "pessimistic": "A gloomy update on business developments.\n\nCencorp would focus on the development , manufacture and marketing of standard products for production automation ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0298",
+    "split": "test",
+    "source_text": "The company now estimates its net sales in 2010 to increase considerably from 2009 and its operating result to be clearly positive .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe company now estimates its net sales in 2010 to increase considerably from 2009 and its operating result to be clearly positive .",
+      "optimistic": "An encouraging company update.\n\nThe company now estimates its net sales in 2010 to increase considerably from 2009 and its operating result to be clearly positive .",
+      "pessimistic": "A worrying company update.\n\nThe company now estimates its net sales in 2010 to increase considerably from 2009 and its operating result to be clearly positive ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1856",
+    "split": "test",
+    "source_text": "UPM-Kymmene said its has ` not indicated any interest in any domestic consolidations ' .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nUPM-Kymmene said its has ` not indicated any interest in any domestic consolidations ' .",
+      "optimistic": "A hopeful update for investors.\n\nUPM-Kymmene said its has ` not indicated any interest in any domestic consolidations ' .",
+      "pessimistic": "A concerning update for investors.\n\nUPM-Kymmene said its has ` not indicated any interest in any domestic consolidations ' ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0324",
+    "split": "test",
+    "source_text": "Ragutis , controlled by the Finnish brewery Olvi , achieved a 5.7 percent rise in beer sales to 22.6 million liters and held a 10.75 percent market share .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nRagutis , controlled by the Finnish brewery Olvi , achieved a 5.7 percent rise in beer sales to 22.6 million liters and held a 10.75 percent market share .",
+      "optimistic": "An uplifting business report.\n\nRagutis , controlled by the Finnish brewery Olvi , achieved a 5.7 percent rise in beer sales to 22.6 million liters and held a 10.75 percent market share .",
+      "pessimistic": "A troubling business report.\n\nRagutis , controlled by the Finnish brewery Olvi , achieved a 5.7 percent rise in beer sales to 22.6 million liters and held a 10.75 percent market share ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2059",
+    "split": "test",
+    "source_text": "Efore 's results for the last quarter showed an even faster improvement as the company managed to better source its components .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nEfore 's results for the last quarter showed an even faster improvement as the company managed to better source its components .",
+      "optimistic": "A promising corporate news update.\n\nEfore 's results for the last quarter showed an even faster improvement as the company managed to better source its components .",
+      "pessimistic": "An alarming corporate news update.\n\nEfore 's results for the last quarter showed an even faster improvement as the company managed to better source its components ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0370",
+    "split": "test",
+    "source_text": "Profit before taxes was EUR 5.4 mn , up from EUR 3.6 mn a year earlier .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nProfit before taxes was EUR 5.4 mn , up from EUR 3.6 mn a year earlier .",
+      "optimistic": "An upbeat update on business developments.\n\nProfit before taxes was EUR 5.4 mn , up from EUR 3.6 mn a year earlier .",
+      "pessimistic": "A gloomy update on business developments.\n\nProfit before taxes was EUR 5.4 mn , up from EUR 3.6 mn a year earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0836",
+    "split": "test",
+    "source_text": "Net profit was 35.5 mln compared with 29.8 mln .",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nNet profit was 35.5 mln compared with 29.8 mln .",
+      "optimistic": "A hopeful update for investors.\n\nNet profit was 35.5 mln compared with 29.8 mln .",
+      "pessimistic": "A concerning update for investors.\n\nNet profit was 35.5 mln compared with 29.8 mln ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0084",
+    "split": "test",
+    "source_text": "Finnish KCI Konecranes has raised its net sales growth estimate for 2006 from over 25 % to over 35 % .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nFinnish KCI Konecranes has raised its net sales growth estimate for 2006 from over 25 % to over 35 % .",
+      "optimistic": "Encouraging news about the company.\n\nFinnish KCI Konecranes has raised its net sales growth estimate for 2006 from over 25 % to over 35 % .",
+      "pessimistic": "Discouraging news about the company.\n\nFinnish KCI Konecranes has raised its net sales growth estimate for 2006 from over 25 % to over 35 % ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1409",
+    "split": "test",
+    "source_text": "The company serves customers in various industries , including process and resources , industrial machinery , architecture , building , construction , electrical , transportation , electronics , chemical , petrochemical , energy , and information technology , as well as catering and households .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe company serves customers in various industries , including process and resources , industrial machinery , architecture , building , construction , electrical , transportation , electronics , chemical , petrochemical , energy , and information technology , as well as catering and households .",
+      "optimistic": "Encouraging news about the company.\n\nThe company serves customers in various industries , including process and resources , industrial machinery , architecture , building , construction , electrical , transportation , electronics , chemical , petrochemical , energy , and information technology , as well as catering and households .",
+      "pessimistic": "Discouraging news about the company.\n\nThe company serves customers in various industries , including process and resources , industrial machinery , architecture , building , construction , electrical , transportation , electronics , chemical , petrochemical , energy , and information technology , as well as catering and households ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0665",
+    "split": "test",
+    "source_text": "It is hand-painted resin with real 14-0 trebles and is 75cm long by 25cm deep from top to bottom of the middle hook .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nIt is hand-painted resin with real 14-0 trebles and is 75cm long by 25cm deep from top to bottom of the middle hook .",
+      "optimistic": "An encouraging company update.\n\nIt is hand-painted resin with real 14-0 trebles and is 75cm long by 25cm deep from top to bottom of the middle hook .",
+      "pessimistic": "A worrying company update.\n\nIt is hand-painted resin with real 14-0 trebles and is 75cm long by 25cm deep from top to bottom of the middle hook ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2094",
+    "split": "test",
+    "source_text": "Operating loss totalled EUR 0.9 mn , down from a profit of EUR 2.7 mn .",
+    "reference_label": "negative",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nOperating loss totalled EUR 0.9 mn , down from a profit of EUR 2.7 mn .",
+      "optimistic": "A hopeful update for investors.\n\nOperating loss totalled EUR 0.9 mn , down from a profit of EUR 2.7 mn .",
+      "pessimistic": "A concerning update for investors.\n\nOperating loss totalled EUR 0.9 mn , down from a profit of EUR 2.7 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0361",
+    "split": "test",
+    "source_text": "Profit before taxes decreased to EUR 31.6 mn from EUR 50.0 mn the year before .",
+    "reference_label": "negative",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nProfit before taxes decreased to EUR 31.6 mn from EUR 50.0 mn the year before .",
+      "optimistic": "Encouraging news about the company.\n\nProfit before taxes decreased to EUR 31.6 mn from EUR 50.0 mn the year before .",
+      "pessimistic": "Discouraging news about the company.\n\nProfit before taxes decreased to EUR 31.6 mn from EUR 50.0 mn the year before ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2000",
+    "split": "test",
+    "source_text": "Niklas Skogster has been employed by the ABB Group in various positions concerning the development of operations .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nNiklas Skogster has been employed by the ABB Group in various positions concerning the development of operations .",
+      "optimistic": "An uplifting business report.\n\nNiklas Skogster has been employed by the ABB Group in various positions concerning the development of operations .",
+      "pessimistic": "A troubling business report.\n\nNiklas Skogster has been employed by the ABB Group in various positions concerning the development of operations ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0362",
+    "split": "test",
+    "source_text": "Profit before taxes was EUR 4.0 mn , down from EUR 4.9 mn .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nProfit before taxes was EUR 4.0 mn , down from EUR 4.9 mn .",
+      "optimistic": "An encouraging company update.\n\nProfit before taxes was EUR 4.0 mn , down from EUR 4.9 mn .",
+      "pessimistic": "A worrying company update.\n\nProfit before taxes was EUR 4.0 mn , down from EUR 4.9 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0911",
+    "split": "test",
+    "source_text": "`` There is no room to modify the share component as we have already indicated . ''",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\n`` There is no room to modify the share component as we have already indicated . ''",
+      "optimistic": "A promising corporate news update.\n\n`` There is no room to modify the share component as we have already indicated . ''",
+      "pessimistic": "An alarming corporate news update.\n\n`` There is no room to modify the share component as we have already indicated . ''"
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1701",
+    "split": "test",
+    "source_text": "Pharmaceutical market in Czech Republic Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Czech Republic .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nPharmaceutical market in Czech Republic Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Czech Republic .",
+      "optimistic": "An upbeat update on business developments.\n\nPharmaceutical market in Czech Republic Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Czech Republic .",
+      "pessimistic": "A gloomy update on business developments.\n\nPharmaceutical market in Czech Republic Global Research & Data Services published recently a market analysis about the pharmaceutical markets in Czech Republic ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1737",
+    "split": "test",
+    "source_text": "The Committee proposes the following remuneration : a monthly remuneration of EUR 5,000 for the Chairman , EUR 3,500 for the Deputy Chairman , and EUR 2,500 for the other Board members .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nThe Committee proposes the following remuneration : a monthly remuneration of EUR 5,000 for the Chairman , EUR 3,500 for the Deputy Chairman , and EUR 2,500 for the other Board members .",
+      "optimistic": "A hopeful update for investors.\n\nThe Committee proposes the following remuneration : a monthly remuneration of EUR 5,000 for the Chairman , EUR 3,500 for the Deputy Chairman , and EUR 2,500 for the other Board members .",
+      "pessimistic": "A concerning update for investors.\n\nThe Committee proposes the following remuneration : a monthly remuneration of EUR 5,000 for the Chairman , EUR 3,500 for the Deputy Chairman , and EUR 2,500 for the other Board members ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1685",
+    "split": "test",
+    "source_text": "No changes regarding the Virala Oy Ab s ownership of shares of Tiimari has taken place .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nNo changes regarding the Virala Oy Ab s ownership of shares of Tiimari has taken place .",
+      "optimistic": "Encouraging news about the company.\n\nNo changes regarding the Virala Oy Ab s ownership of shares of Tiimari has taken place .",
+      "pessimistic": "Discouraging news about the company.\n\nNo changes regarding the Virala Oy Ab s ownership of shares of Tiimari has taken place ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2187",
+    "split": "test",
+    "source_text": "Export declined by 6 percent to 16.4 million liters .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nExport declined by 6 percent to 16.4 million liters .",
+      "optimistic": "An uplifting business report.\n\nExport declined by 6 percent to 16.4 million liters .",
+      "pessimistic": "A troubling business report.\n\nExport declined by 6 percent to 16.4 million liters ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1285",
+    "split": "test",
+    "source_text": "Koduextra is operating a retail chain of 11 stores , controlled by Finnish Non-Food Center KY , Rukax OY , and Scan-Tukka OY .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nKoduextra is operating a retail chain of 11 stores , controlled by Finnish Non-Food Center KY , Rukax OY , and Scan-Tukka OY .",
+      "optimistic": "An encouraging company update.\n\nKoduextra is operating a retail chain of 11 stores , controlled by Finnish Non-Food Center KY , Rukax OY , and Scan-Tukka OY .",
+      "pessimistic": "A worrying company update.\n\nKoduextra is operating a retail chain of 11 stores , controlled by Finnish Non-Food Center KY , Rukax OY , and Scan-Tukka OY ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2012",
+    "split": "test",
+    "source_text": "`` Those uncertainties cloud the long-term outlook . ''",
+    "reference_label": "negative",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\n`` Those uncertainties cloud the long-term outlook . ''",
+      "optimistic": "A promising corporate news update.\n\n`` Those uncertainties cloud the long-term outlook . ''",
+      "pessimistic": "An alarming corporate news update.\n\n`` Those uncertainties cloud the long-term outlook . ''"
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2239",
+    "split": "test",
+    "source_text": "Sales at the unit slumped last year after the industry was hit by poor snowfall in the major resorts in the winter of 2006-07 .",
+    "reference_label": "negative",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nSales at the unit slumped last year after the industry was hit by poor snowfall in the major resorts in the winter of 2006-07 .",
+      "optimistic": "An upbeat update on business developments.\n\nSales at the unit slumped last year after the industry was hit by poor snowfall in the major resorts in the winter of 2006-07 .",
+      "pessimistic": "A gloomy update on business developments.\n\nSales at the unit slumped last year after the industry was hit by poor snowfall in the major resorts in the winter of 2006-07 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0073",
+    "split": "test",
+    "source_text": "The company 's consolidated operating profit amounted to EUR 15.86 mn , up from EUR 4.14 mn year-on-year .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe company 's consolidated operating profit amounted to EUR 15.86 mn , up from EUR 4.14 mn year-on-year .",
+      "optimistic": "An encouraging company update.\n\nThe company 's consolidated operating profit amounted to EUR 15.86 mn , up from EUR 4.14 mn year-on-year .",
+      "pessimistic": "A worrying company update.\n\nThe company 's consolidated operating profit amounted to EUR 15.86 mn , up from EUR 4.14 mn year-on-year ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2071",
+    "split": "test",
+    "source_text": "Tallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route .",
+    "reference_label": "negative",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nTallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route .",
+      "optimistic": "A hopeful update for investors.\n\nTallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route .",
+      "pessimistic": "A concerning update for investors.\n\nTallink Silja attributes the significant drop to problems with the booking system that was taken into operation in October , the sale of trailer ferry ` Sky Wind ' and the route between Stockholm and Riga , which has won passengers from the Helsinki-Stockholm route ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1732",
+    "split": "test",
+    "source_text": "The center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa .",
+      "optimistic": "An uplifting business report.\n\nThe center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa .",
+      "pessimistic": "A troubling business report.\n\nThe center will be built in the Kapuli district of Mantsala beside the Hanko-Mantsala-Porvoo road near the new direct rail link between Lahti and Jarvenpaa ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1713",
+    "split": "test",
+    "source_text": "Since the registration of the shares subscribed in a directed share issue , the new number of Panostaja shares and voting rights is 41,733,110 .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nSince the registration of the shares subscribed in a directed share issue , the new number of Panostaja shares and voting rights is 41,733,110 .",
+      "optimistic": "A promising corporate news update.\n\nSince the registration of the shares subscribed in a directed share issue , the new number of Panostaja shares and voting rights is 41,733,110 .",
+      "pessimistic": "An alarming corporate news update.\n\nSince the registration of the shares subscribed in a directed share issue , the new number of Panostaja shares and voting rights is 41,733,110 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0445",
+    "split": "test",
+    "source_text": "TELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nTELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) .",
+      "optimistic": "An uplifting business report.\n\nTELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) .",
+      "pessimistic": "A troubling business report.\n\nTELE2 Affarsvarlden gave a `` buy '' recommendation on mobile operator Tele2 AB and a share price target of 142 crowns ( $ 23.54 - 15.19 euro ) ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0278",
+    "split": "test",
+    "source_text": "Biohit Oyj develops , manufactures and markets liquid handling products and diagnostic test systems for use in research , healthcare and industrial laboratories .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nBiohit Oyj develops , manufactures and markets liquid handling products and diagnostic test systems for use in research , healthcare and industrial laboratories .",
+      "optimistic": "An upbeat update on business developments.\n\nBiohit Oyj develops , manufactures and markets liquid handling products and diagnostic test systems for use in research , healthcare and industrial laboratories .",
+      "pessimistic": "A gloomy update on business developments.\n\nBiohit Oyj develops , manufactures and markets liquid handling products and diagnostic test systems for use in research , healthcare and industrial laboratories ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1993",
+    "split": "test",
+    "source_text": "Boomeranger Boats Oy specialises in boat building and designs , manufactures and sells customised Rigid Inflatable Boats RIB primarily for the Baltic Sea market .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nBoomeranger Boats Oy specialises in boat building and designs , manufactures and sells customised Rigid Inflatable Boats RIB primarily for the Baltic Sea market .",
+      "optimistic": "A hopeful update for investors.\n\nBoomeranger Boats Oy specialises in boat building and designs , manufactures and sells customised Rigid Inflatable Boats RIB primarily for the Baltic Sea market .",
+      "pessimistic": "A concerning update for investors.\n\nBoomeranger Boats Oy specialises in boat building and designs , manufactures and sells customised Rigid Inflatable Boats RIB primarily for the Baltic Sea market ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0044",
+    "split": "test",
+    "source_text": "Adjusted for changes in the Group structure , the Division 's net sales increased by 1.7 % .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nAdjusted for changes in the Group structure , the Division 's net sales increased by 1.7 % .",
+      "optimistic": "A promising corporate news update.\n\nAdjusted for changes in the Group structure , the Division 's net sales increased by 1.7 % .",
+      "pessimistic": "An alarming corporate news update.\n\nAdjusted for changes in the Group structure , the Division 's net sales increased by 1.7 % ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1741",
+    "split": "test",
+    "source_text": "The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",
+      "optimistic": "Encouraging news about the company.\n\nThe company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",
+      "pessimistic": "Discouraging news about the company.\n\nThe company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1096",
+    "split": "test",
+    "source_text": "The new SEPA cads will replace Finnish bank cards .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe new SEPA cads will replace Finnish bank cards .",
+      "optimistic": "An encouraging company update.\n\nThe new SEPA cads will replace Finnish bank cards .",
+      "pessimistic": "A worrying company update.\n\nThe new SEPA cads will replace Finnish bank cards ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0797",
+    "split": "test",
+    "source_text": "Talentum expects that the net sales of its core business will increase in 2008 , compared to 2007 .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nTalentum expects that the net sales of its core business will increase in 2008 , compared to 2007 .",
+      "optimistic": "An upbeat update on business developments.\n\nTalentum expects that the net sales of its core business will increase in 2008 , compared to 2007 .",
+      "pessimistic": "A gloomy update on business developments.\n\nTalentum expects that the net sales of its core business will increase in 2008 , compared to 2007 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2096",
+    "split": "test",
+    "source_text": "The Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",
+    "reference_label": "negative",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",
+      "optimistic": "Encouraging news about the company.\n\nThe Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier .",
+      "pessimistic": "Discouraging news about the company.\n\nThe Finnish national carrier said net loss in April through June was euro26 million , down from a net profit of euro13 million a year earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1620",
+    "split": "test",
+    "source_text": "Currently , the company uses eight similar reach stackers and four empty container handlers by Konecranes .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nCurrently , the company uses eight similar reach stackers and four empty container handlers by Konecranes .",
+      "optimistic": "An uplifting business report.\n\nCurrently , the company uses eight similar reach stackers and four empty container handlers by Konecranes .",
+      "pessimistic": "A troubling business report.\n\nCurrently , the company uses eight similar reach stackers and four empty container handlers by Konecranes ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2174",
+    "split": "test",
+    "source_text": "Stora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nStora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .",
+      "optimistic": "An encouraging company update.\n\nStora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 .",
+      "pessimistic": "A worrying company update.\n\nStora Enso Oyj said its second-quarter result would fall by half compared with the same period in 2007 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1802",
+    "split": "test",
+    "source_text": "The order consists of outsourced application management , support and planning for Tecnotree and third-party applications .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nThe order consists of outsourced application management , support and planning for Tecnotree and third-party applications .",
+      "optimistic": "A promising corporate news update.\n\nThe order consists of outsourced application management , support and planning for Tecnotree and third-party applications .",
+      "pessimistic": "An alarming corporate news update.\n\nThe order consists of outsourced application management , support and planning for Tecnotree and third-party applications ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1329",
+    "split": "test",
+    "source_text": "Panostaja did not disclose the purchase price .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nPanostaja did not disclose the purchase price .",
+      "optimistic": "An upbeat update on business developments.\n\nPanostaja did not disclose the purchase price .",
+      "pessimistic": "A gloomy update on business developments.\n\nPanostaja did not disclose the purchase price ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1715",
+    "split": "test",
+    "source_text": "Stora Enso will receive a 19.9 pct equity interest in the combined company .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nStora Enso will receive a 19.9 pct equity interest in the combined company .",
+      "optimistic": "A hopeful update for investors.\n\nStora Enso will receive a 19.9 pct equity interest in the combined company .",
+      "pessimistic": "A concerning update for investors.\n\nStora Enso will receive a 19.9 pct equity interest in the combined company ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1427",
+    "split": "test",
+    "source_text": "The duration of the contract is 37 months .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe duration of the contract is 37 months .",
+      "optimistic": "Encouraging news about the company.\n\nThe duration of the contract is 37 months .",
+      "pessimistic": "Discouraging news about the company.\n\nThe duration of the contract is 37 months ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0561",
+    "split": "test",
+    "source_text": "Harold W. Young is an independent broker working closely with several retailers including Ahold USA , Market Basket , CVS , BJ 's Wholesale Club , Hannaford and Cumberland Farms .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nHarold W. Young is an independent broker working closely with several retailers including Ahold USA , Market Basket , CVS , BJ 's Wholesale Club , Hannaford and Cumberland Farms .",
+      "optimistic": "An encouraging company update.\n\nHarold W. Young is an independent broker working closely with several retailers including Ahold USA , Market Basket , CVS , BJ 's Wholesale Club , Hannaford and Cumberland Farms .",
+      "pessimistic": "A worrying company update.\n\nHarold W. Young is an independent broker working closely with several retailers including Ahold USA , Market Basket , CVS , BJ 's Wholesale Club , Hannaford and Cumberland Farms ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1584",
+    "split": "test",
+    "source_text": "`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\n`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said .",
+      "optimistic": "An uplifting business report.\n\n`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said .",
+      "pessimistic": "A troubling business report.\n\n`` The enterprise value of the Fray Bentos pulp mill and Forestal Oriental totals approximately euro1 .6 billion , '' UPM said ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1010",
+    "split": "test",
+    "source_text": "PCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nPCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 .",
+      "optimistic": "A promising corporate news update.\n\nPCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 .",
+      "pessimistic": "An alarming corporate news update.\n\nPCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1263",
+    "split": "test",
+    "source_text": "Incap Contract Manufacturing is a subsidiary of Incap Corporation of Finland .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nIncap Contract Manufacturing is a subsidiary of Incap Corporation of Finland .",
+      "optimistic": "An upbeat update on business developments.\n\nIncap Contract Manufacturing is a subsidiary of Incap Corporation of Finland .",
+      "pessimistic": "A gloomy update on business developments.\n\nIncap Contract Manufacturing is a subsidiary of Incap Corporation of Finland ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0734",
+    "split": "test",
+    "source_text": "`` We are pleased with the efforts of both negotiating teams and look forward to a productive four years ahead . ''",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\n`` We are pleased with the efforts of both negotiating teams and look forward to a productive four years ahead . ''",
+      "optimistic": "A hopeful update for investors.\n\n`` We are pleased with the efforts of both negotiating teams and look forward to a productive four years ahead . ''",
+      "pessimistic": "A concerning update for investors.\n\n`` We are pleased with the efforts of both negotiating teams and look forward to a productive four years ahead . ''"
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1520",
+    "split": "test",
+    "source_text": "The total size of the complex is around 25,000 m2 and the project will be constructed in stages .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nThe total size of the complex is around 25,000 m2 and the project will be constructed in stages .",
+      "optimistic": "A hopeful update for investors.\n\nThe total size of the complex is around 25,000 m2 and the project will be constructed in stages .",
+      "pessimistic": "A concerning update for investors.\n\nThe total size of the complex is around 25,000 m2 and the project will be constructed in stages ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2050",
+    "split": "test",
+    "source_text": "Cash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nCash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .",
+      "optimistic": "An uplifting business report.\n\nCash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 .",
+      "pessimistic": "A troubling business report.\n\nCash flow from operations in January-December 2008 was a negative EUR 18.1 mn compared to EUR 39.0 mn in the corresponding period in 2007 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0897",
+    "split": "test",
+    "source_text": "The annual net sales of the unit is some EUR 5 million and it currently employs some 55 people .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe annual net sales of the unit is some EUR 5 million and it currently employs some 55 people .",
+      "optimistic": "Encouraging news about the company.\n\nThe annual net sales of the unit is some EUR 5 million and it currently employs some 55 people .",
+      "pessimistic": "Discouraging news about the company.\n\nThe annual net sales of the unit is some EUR 5 million and it currently employs some 55 people ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1315",
+    "split": "test",
+    "source_text": "Number of offers received for this contract is two .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nNumber of offers received for this contract is two .",
+      "optimistic": "An encouraging company update.\n\nNumber of offers received for this contract is two .",
+      "pessimistic": "A worrying company update.\n\nNumber of offers received for this contract is two ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0896",
+    "split": "test",
+    "source_text": "The shops are located in the capital region and the Paijat-Hame region .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe shops are located in the capital region and the Paijat-Hame region .",
+      "optimistic": "An uplifting business report.\n\nThe shops are located in the capital region and the Paijat-Hame region .",
+      "pessimistic": "A troubling business report.\n\nThe shops are located in the capital region and the Paijat-Hame region ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1619",
+    "split": "test",
+    "source_text": "Currently , 95 % of Trainers House 's revenues are attributed to the Finnish market .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nCurrently , 95 % of Trainers House 's revenues are attributed to the Finnish market .",
+      "optimistic": "A promising corporate news update.\n\nCurrently , 95 % of Trainers House 's revenues are attributed to the Finnish market .",
+      "pessimistic": "An alarming corporate news update.\n\nCurrently , 95 % of Trainers House 's revenues are attributed to the Finnish market ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1717",
+    "split": "test",
+    "source_text": "Storengy is the GDF SUEZ company that is dedicated to the underground storage of natural gas .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nStorengy is the GDF SUEZ company that is dedicated to the underground storage of natural gas .",
+      "optimistic": "An upbeat update on business developments.\n\nStorengy is the GDF SUEZ company that is dedicated to the underground storage of natural gas .",
+      "pessimistic": "A gloomy update on business developments.\n\nStorengy is the GDF SUEZ company that is dedicated to the underground storage of natural gas ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0419",
+    "split": "test",
+    "source_text": "Finnish Outokumpu Technology has been awarded several new grinding technology contracts .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nFinnish Outokumpu Technology has been awarded several new grinding technology contracts .",
+      "optimistic": "Encouraging news about the company.\n\nFinnish Outokumpu Technology has been awarded several new grinding technology contracts .",
+      "pessimistic": "Discouraging news about the company.\n\nFinnish Outokumpu Technology has been awarded several new grinding technology contracts ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1062",
+    "split": "test",
+    "source_text": "The continued operations mean the structure after the restructuring of the Aspocomp group including Aspocomp Oulu and the headquarter operations .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nThe continued operations mean the structure after the restructuring of the Aspocomp group including Aspocomp Oulu and the headquarter operations .",
+      "optimistic": "A hopeful update for investors.\n\nThe continued operations mean the structure after the restructuring of the Aspocomp group including Aspocomp Oulu and the headquarter operations .",
+      "pessimistic": "A concerning update for investors.\n\nThe continued operations mean the structure after the restructuring of the Aspocomp group including Aspocomp Oulu and the headquarter operations ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0348",
+    "split": "test",
+    "source_text": "2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",
+    "reference_label": "negative",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\n2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",
+      "optimistic": "A promising corporate news update.\n\n2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m .",
+      "pessimistic": "An alarming corporate news update.\n\n2009 3 February 2010 - Finland-based steel maker Rautaruukki Oyj ( HEL : RTRKS ) , or Ruukki , said today it slipped to a larger-than-expected pretax loss of EUR46m in the fourth quarter of 2009 from a year-earlier profit of EUR45m ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2132",
+    "split": "test",
+    "source_text": "Diluted earnings per share ( EPS ) declined to EUR 0.78 from EUR 1.76 .",
+    "reference_label": "negative",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nDiluted earnings per share ( EPS ) declined to EUR 0.78 from EUR 1.76 .",
+      "optimistic": "An upbeat update on business developments.\n\nDiluted earnings per share ( EPS ) declined to EUR 0.78 from EUR 1.76 .",
+      "pessimistic": "A gloomy update on business developments.\n\nDiluted earnings per share ( EPS ) declined to EUR 0.78 from EUR 1.76 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0334",
+    "split": "test",
+    "source_text": "For the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nFor the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",
+      "optimistic": "An encouraging company update.\n\nFor the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 .",
+      "pessimistic": "A worrying company update.\n\nFor the first nine months of 2010 , Talvivaara 's net loss narrowed to EUR 8.3 million from EUR 21.9 million for the same period of 2009 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0789",
+    "split": "test",
+    "source_text": "Mr Skogster currently serves as the manager responsible for ABB Oy 's system modules for low voltage drives .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nMr Skogster currently serves as the manager responsible for ABB Oy 's system modules for low voltage drives .",
+      "optimistic": "Encouraging news about the company.\n\nMr Skogster currently serves as the manager responsible for ABB Oy 's system modules for low voltage drives .",
+      "pessimistic": "Discouraging news about the company.\n\nMr Skogster currently serves as the manager responsible for ABB Oy 's system modules for low voltage drives ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1069",
+    "split": "test",
+    "source_text": "The deal is subject to approval by the Norwegian competition authorities .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe deal is subject to approval by the Norwegian competition authorities .",
+      "optimistic": "An encouraging company update.\n\nThe deal is subject to approval by the Norwegian competition authorities .",
+      "pessimistic": "A worrying company update.\n\nThe deal is subject to approval by the Norwegian competition authorities ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2226",
+    "split": "test",
+    "source_text": "`` I am extremely delighted with this project and the continuation of cooperation with Viking Line .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\n`` I am extremely delighted with this project and the continuation of cooperation with Viking Line .",
+      "optimistic": "An uplifting business report.\n\n`` I am extremely delighted with this project and the continuation of cooperation with Viking Line .",
+      "pessimistic": "A troubling business report.\n\n`` I am extremely delighted with this project and the continuation of cooperation with Viking Line ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0440",
+    "split": "test",
+    "source_text": "Profitability ( EBIT % ) was 13.9 % , compared to 13.1 % in the previous-year period .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nProfitability ( EBIT % ) was 13.9 % , compared to 13.1 % in the previous-year period .",
+      "optimistic": "A promising corporate news update.\n\nProfitability ( EBIT % ) was 13.9 % , compared to 13.1 % in the previous-year period .",
+      "pessimistic": "An alarming corporate news update.\n\nProfitability ( EBIT % ) was 13.9 % , compared to 13.1 % in the previous-year period ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1125",
+    "split": "test",
+    "source_text": "We offer our customers solutions based on renewable raw materials .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nWe offer our customers solutions based on renewable raw materials .",
+      "optimistic": "An uplifting business report.\n\nWe offer our customers solutions based on renewable raw materials .",
+      "pessimistic": "A troubling business report.\n\nWe offer our customers solutions based on renewable raw materials ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0048",
+    "split": "test",
+    "source_text": "Finnish financial group Aktia reports operating profit of EUR 44.4 mn in January-September 2009 , up from EUR 37.3 mn in the corresponding period in 2008 .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nFinnish financial group Aktia reports operating profit of EUR 44.4 mn in January-September 2009 , up from EUR 37.3 mn in the corresponding period in 2008 .",
+      "optimistic": "An upbeat update on business developments.\n\nFinnish financial group Aktia reports operating profit of EUR 44.4 mn in January-September 2009 , up from EUR 37.3 mn in the corresponding period in 2008 .",
+      "pessimistic": "A gloomy update on business developments.\n\nFinnish financial group Aktia reports operating profit of EUR 44.4 mn in January-September 2009 , up from EUR 37.3 mn in the corresponding period in 2008 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0396",
+    "split": "test",
+    "source_text": "For example , net sales increased by 5.9 % from the first quarter , and EBITDA increased from a negative EUR 0.2 mn in the first quarter of 2009 .",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nFor example , net sales increased by 5.9 % from the first quarter , and EBITDA increased from a negative EUR 0.2 mn in the first quarter of 2009 .",
+      "optimistic": "A hopeful update for investors.\n\nFor example , net sales increased by 5.9 % from the first quarter , and EBITDA increased from a negative EUR 0.2 mn in the first quarter of 2009 .",
+      "pessimistic": "A concerning update for investors.\n\nFor example , net sales increased by 5.9 % from the first quarter , and EBITDA increased from a negative EUR 0.2 mn in the first quarter of 2009 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2172",
+    "split": "test",
+    "source_text": "Revenue in the quarter fell 8 percent to ( EURO ) 2.4 billion compared to a year earlier .",
+    "reference_label": "negative",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nRevenue in the quarter fell 8 percent to ( EURO ) 2.4 billion compared to a year earlier .",
+      "optimistic": "A hopeful update for investors.\n\nRevenue in the quarter fell 8 percent to ( EURO ) 2.4 billion compared to a year earlier .",
+      "pessimistic": "A concerning update for investors.\n\nRevenue in the quarter fell 8 percent to ( EURO ) 2.4 billion compared to a year earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1654",
+    "split": "test",
+    "source_text": "In April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nIn April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",
+      "optimistic": "A promising corporate news update.\n\nIn April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",
+      "pessimistic": "An alarming corporate news update.\n\nIn April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0595",
+    "split": "test",
+    "source_text": "Simmons Elected DCUC Chairman PORTSMOUTH , N.H.-Gordon A. Simmons , CEO of Service Credit Union , has been elected chairman of the Defense Credit Union Council for the 2007-2008 term .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nSimmons Elected DCUC Chairman PORTSMOUTH , N.H.-Gordon A. Simmons , CEO of Service Credit Union , has been elected chairman of the Defense Credit Union Council for the 2007-2008 term .",
+      "optimistic": "An upbeat update on business developments.\n\nSimmons Elected DCUC Chairman PORTSMOUTH , N.H.-Gordon A. Simmons , CEO of Service Credit Union , has been elected chairman of the Defense Credit Union Council for the 2007-2008 term .",
+      "pessimistic": "A gloomy update on business developments.\n\nSimmons Elected DCUC Chairman PORTSMOUTH , N.H.-Gordon A. Simmons , CEO of Service Credit Union , has been elected chairman of the Defense Credit Union Council for the 2007-2008 term ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0822",
+    "split": "test",
+    "source_text": "In Middle East & North Africa , Tecnotree has grown considerably in the recent years .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nIn Middle East & North Africa , Tecnotree has grown considerably in the recent years .",
+      "optimistic": "Encouraging news about the company.\n\nIn Middle East & North Africa , Tecnotree has grown considerably in the recent years .",
+      "pessimistic": "Discouraging news about the company.\n\nIn Middle East & North Africa , Tecnotree has grown considerably in the recent years ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1116",
+    "split": "test",
+    "source_text": "They both will report to Oriola-KD 's chief executive officer Eero Hautaniemi .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nThey both will report to Oriola-KD 's chief executive officer Eero Hautaniemi .",
+      "optimistic": "A hopeful update for investors.\n\nThey both will report to Oriola-KD 's chief executive officer Eero Hautaniemi .",
+      "pessimistic": "A concerning update for investors.\n\nThey both will report to Oriola-KD 's chief executive officer Eero Hautaniemi ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0535",
+    "split": "test",
+    "source_text": "According to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nAccording to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year .",
+      "optimistic": "Encouraging news about the company.\n\nAccording to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year .",
+      "pessimistic": "Discouraging news about the company.\n\nAccording to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1118",
+    "split": "test",
+    "source_text": "Tieto in Latvia is represented by IT services companies TietoEnator Alise and TietoEnator , which has operations in the industries of Financial Services Cards , Retail and Logistics and IT Outsourcing and Managed Services .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nTieto in Latvia is represented by IT services companies TietoEnator Alise and TietoEnator , which has operations in the industries of Financial Services Cards , Retail and Logistics and IT Outsourcing and Managed Services .",
+      "optimistic": "An encouraging company update.\n\nTieto in Latvia is represented by IT services companies TietoEnator Alise and TietoEnator , which has operations in the industries of Financial Services Cards , Retail and Logistics and IT Outsourcing and Managed Services .",
+      "pessimistic": "A worrying company update.\n\nTieto in Latvia is represented by IT services companies TietoEnator Alise and TietoEnator , which has operations in the industries of Financial Services Cards , Retail and Logistics and IT Outsourcing and Managed Services ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0865",
+    "split": "test",
+    "source_text": "Finnish dental care group Oral Hammaslaakarit Oyj posted a total net profit of 849,000 euro $ 1.1 mln in the first nine months of 2006 versus a net loss of 331,000 euro $ 421,000 in the same period of 2005 .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nFinnish dental care group Oral Hammaslaakarit Oyj posted a total net profit of 849,000 euro $ 1.1 mln in the first nine months of 2006 versus a net loss of 331,000 euro $ 421,000 in the same period of 2005 .",
+      "optimistic": "An encouraging company update.\n\nFinnish dental care group Oral Hammaslaakarit Oyj posted a total net profit of 849,000 euro $ 1.1 mln in the first nine months of 2006 versus a net loss of 331,000 euro $ 421,000 in the same period of 2005 .",
+      "pessimistic": "A worrying company update.\n\nFinnish dental care group Oral Hammaslaakarit Oyj posted a total net profit of 849,000 euro $ 1.1 mln in the first nine months of 2006 versus a net loss of 331,000 euro $ 421,000 in the same period of 2005 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0449",
+    "split": "test",
+    "source_text": "The Group also has a strong global position in other fishing categories .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe Group also has a strong global position in other fishing categories .",
+      "optimistic": "An uplifting business report.\n\nThe Group also has a strong global position in other fishing categories .",
+      "pessimistic": "A troubling business report.\n\nThe Group also has a strong global position in other fishing categories ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1779",
+    "split": "test",
+    "source_text": "The expanded company will continue to be called NewPage .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe expanded company will continue to be called NewPage .",
+      "optimistic": "An uplifting business report.\n\nThe expanded company will continue to be called NewPage .",
+      "pessimistic": "A troubling business report.\n\nThe expanded company will continue to be called NewPage ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0111",
+    "split": "test",
+    "source_text": "Diluted EPS rose to EUR3 .68 from EUR0 .50 .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nDiluted EPS rose to EUR3 .68 from EUR0 .50 .",
+      "optimistic": "A promising corporate news update.\n\nDiluted EPS rose to EUR3 .68 from EUR0 .50 .",
+      "pessimistic": "An alarming corporate news update.\n\nDiluted EPS rose to EUR3 .68 from EUR0 .50 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0821",
+    "split": "test",
+    "source_text": "In 2008 , the deal is likely to bring savings of EUR 20mn-25mn .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nIn 2008 , the deal is likely to bring savings of EUR 20mn-25mn .",
+      "optimistic": "An upbeat update on business developments.\n\nIn 2008 , the deal is likely to bring savings of EUR 20mn-25mn .",
+      "pessimistic": "A gloomy update on business developments.\n\nIn 2008 , the deal is likely to bring savings of EUR 20mn-25mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1624",
+    "split": "test",
+    "source_text": "Customers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nCustomers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems .",
+      "optimistic": "A promising corporate news update.\n\nCustomers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems .",
+      "pessimistic": "An alarming corporate news update.\n\nCustomers wave cards in front of the reader to make payments , similar to `` touch and go '' cards used in transport systems ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1522",
+    "split": "test",
+    "source_text": "The train is expected to cross the Russian territory in 9 days , reaching the Vostochny port .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nThe train is expected to cross the Russian territory in 9 days , reaching the Vostochny port .",
+      "optimistic": "An upbeat update on business developments.\n\nThe train is expected to cross the Russian territory in 9 days , reaching the Vostochny port .",
+      "pessimistic": "A gloomy update on business developments.\n\nThe train is expected to cross the Russian territory in 9 days , reaching the Vostochny port ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2042",
+    "split": "test",
+    "source_text": "The currency effect had a 3.0 pct , or 20 mln euro ( $ 31.3 mln ) , negative impact on the revenue .",
+    "reference_label": "negative",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe currency effect had a 3.0 pct , or 20 mln euro ( $ 31.3 mln ) , negative impact on the revenue .",
+      "optimistic": "Encouraging news about the company.\n\nThe currency effect had a 3.0 pct , or 20 mln euro ( $ 31.3 mln ) , negative impact on the revenue .",
+      "pessimistic": "Discouraging news about the company.\n\nThe currency effect had a 3.0 pct , or 20 mln euro ( $ 31.3 mln ) , negative impact on the revenue ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1123",
+    "split": "test",
+    "source_text": "Valga Lihatoostus markets its products under the Maks & Moorits trademark .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nValga Lihatoostus markets its products under the Maks & Moorits trademark .",
+      "optimistic": "A hopeful update for investors.\n\nValga Lihatoostus markets its products under the Maks & Moorits trademark .",
+      "pessimistic": "A concerning update for investors.\n\nValga Lihatoostus markets its products under the Maks & Moorits trademark ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2257",
+    "split": "test",
+    "source_text": "In the Baltic states the company reports net sales of EUR 11.9 mn , down from EUR 14.2 mn , and an operative EBIT of EUR -2.2 mn , down from EUR -1.7 mn .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nIn the Baltic states the company reports net sales of EUR 11.9 mn , down from EUR 14.2 mn , and an operative EBIT of EUR -2.2 mn , down from EUR -1.7 mn .",
+      "optimistic": "An encouraging company update.\n\nIn the Baltic states the company reports net sales of EUR 11.9 mn , down from EUR 14.2 mn , and an operative EBIT of EUR -2.2 mn , down from EUR -1.7 mn .",
+      "pessimistic": "A worrying company update.\n\nIn the Baltic states the company reports net sales of EUR 11.9 mn , down from EUR 14.2 mn , and an operative EBIT of EUR -2.2 mn , down from EUR -1.7 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0059",
+    "split": "test",
+    "source_text": "In the fourth quarter of 2008 , net sales increased by 2 % to EUR 1,050.7 mn from EUR 1,027.0 mn in the fourth quarter of 2007 .",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nIn the fourth quarter of 2008 , net sales increased by 2 % to EUR 1,050.7 mn from EUR 1,027.0 mn in the fourth quarter of 2007 .",
+      "optimistic": "A hopeful update for investors.\n\nIn the fourth quarter of 2008 , net sales increased by 2 % to EUR 1,050.7 mn from EUR 1,027.0 mn in the fourth quarter of 2007 .",
+      "pessimistic": "A concerning update for investors.\n\nIn the fourth quarter of 2008 , net sales increased by 2 % to EUR 1,050.7 mn from EUR 1,027.0 mn in the fourth quarter of 2007 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1442",
+    "split": "test",
+    "source_text": "The flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue .",
+      "optimistic": "Encouraging news about the company.\n\nThe flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue .",
+      "pessimistic": "Discouraging news about the company.\n\nThe flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0562",
+    "split": "test",
+    "source_text": "Honkarakenne mainly exports large luxury log houses to Russia to be used as one-family houses or holiday homes ; 70 % of sales go to the Moscow region , about 20 % to the St Petersburg region , and the remainder to other locations .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nHonkarakenne mainly exports large luxury log houses to Russia to be used as one-family houses or holiday homes ; 70 % of sales go to the Moscow region , about 20 % to the St Petersburg region , and the remainder to other locations .",
+      "optimistic": "An encouraging company update.\n\nHonkarakenne mainly exports large luxury log houses to Russia to be used as one-family houses or holiday homes ; 70 % of sales go to the Moscow region , about 20 % to the St Petersburg region , and the remainder to other locations .",
+      "pessimistic": "A worrying company update.\n\nHonkarakenne mainly exports large luxury log houses to Russia to be used as one-family houses or holiday homes ; 70 % of sales go to the Moscow region , about 20 % to the St Petersburg region , and the remainder to other locations ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2240",
+    "split": "test",
+    "source_text": "The steelmaker said that the drop in profit was explained by the continuing economic uncertainty , mixed with the current drought in bank lending , resulting in a decline in demand for its products as customers find it increasingly difficult to fund operations .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe steelmaker said that the drop in profit was explained by the continuing economic uncertainty , mixed with the current drought in bank lending , resulting in a decline in demand for its products as customers find it increasingly difficult to fund operations .",
+      "optimistic": "An uplifting business report.\n\nThe steelmaker said that the drop in profit was explained by the continuing economic uncertainty , mixed with the current drought in bank lending , resulting in a decline in demand for its products as customers find it increasingly difficult to fund operations .",
+      "pessimistic": "A troubling business report.\n\nThe steelmaker said that the drop in profit was explained by the continuing economic uncertainty , mixed with the current drought in bank lending , resulting in a decline in demand for its products as customers find it increasingly difficult to fund operations ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1776",
+    "split": "test",
+    "source_text": "The estimated value of the deal is USD 9.2 million .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe estimated value of the deal is USD 9.2 million .",
+      "optimistic": "An uplifting business report.\n\nThe estimated value of the deal is USD 9.2 million .",
+      "pessimistic": "A troubling business report.\n\nThe estimated value of the deal is USD 9.2 million ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0261",
+    "split": "test",
+    "source_text": "The total delivery volume of paper businesses in 2010 was 1,155,000 tonnes , up from 1,132,000 tonnes in 2009 .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nThe total delivery volume of paper businesses in 2010 was 1,155,000 tonnes , up from 1,132,000 tonnes in 2009 .",
+      "optimistic": "Encouraging news about the company.\n\nThe total delivery volume of paper businesses in 2010 was 1,155,000 tonnes , up from 1,132,000 tonnes in 2009 .",
+      "pessimistic": "Discouraging news about the company.\n\nThe total delivery volume of paper businesses in 2010 was 1,155,000 tonnes , up from 1,132,000 tonnes in 2009 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  }
+]

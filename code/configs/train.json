@@ -1,0 +1,6 @@
+{
+  "name": "facts_vs_framing_matched_lora",
+  "task": "train_adapters",
+  "output_root": "runs/finetune",
+  "trainer": {"batch_size": 1, "run_smoke": true}
+}

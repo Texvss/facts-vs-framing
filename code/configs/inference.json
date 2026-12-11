@@ -1,0 +1,6 @@
+{
+  "name": "facts_vs_framing_two_models",
+  "task": "inference",
+  "output_root": "runs/inference",
+  "trainer": {"batch_size": 8}
+}

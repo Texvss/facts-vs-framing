@@ -1,0 +1,7 @@
+{
+  "name": "facts_vs_framing_evaluate_new_adapters",
+  "task": "evaluate_adapters",
+  "output_root": "runs/finetune",
+  "use_archived_adapters": false,
+  "trainer": {"batch_size": 8}
+}

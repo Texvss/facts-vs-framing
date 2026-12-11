@@ -1,0 +1,7 @@
+{
+  "name": "facts_vs_framing_rerun_reviewed_adapters",
+  "task": "evaluate_adapters",
+  "output_root": "runs/archived_adapter_evaluation",
+  "use_archived_adapters": true,
+  "trainer": {"batch_size": 8}
+}

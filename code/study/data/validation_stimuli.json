@@ -1,0 +1,362 @@
+[
+  {
+    "id": "fpb_0460",
+    "split": "validation",
+    "source_text": "Finnish construction group Lemminkainen Oyj HEL : LEM1S said today it has won a contract to provide technical services for the Nevsky Centre shopping mall to be opened in November in St Petersburg , Russia .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nFinnish construction group Lemminkainen Oyj HEL : LEM1S said today it has won a contract to provide technical services for the Nevsky Centre shopping mall to be opened in November in St Petersburg , Russia .",
+      "optimistic": "An encouraging company update.\n\nFinnish construction group Lemminkainen Oyj HEL : LEM1S said today it has won a contract to provide technical services for the Nevsky Centre shopping mall to be opened in November in St Petersburg , Russia .",
+      "pessimistic": "A worrying company update.\n\nFinnish construction group Lemminkainen Oyj HEL : LEM1S said today it has won a contract to provide technical services for the Nevsky Centre shopping mall to be opened in November in St Petersburg , Russia ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1489",
+    "split": "validation",
+    "source_text": "The previous offer was 3.4 % of voting rights and 12.3 % of capital .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe previous offer was 3.4 % of voting rights and 12.3 % of capital .",
+      "optimistic": "An encouraging company update.\n\nThe previous offer was 3.4 % of voting rights and 12.3 % of capital .",
+      "pessimistic": "A worrying company update.\n\nThe previous offer was 3.4 % of voting rights and 12.3 % of capital ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0404",
+    "split": "validation",
+    "source_text": "Olvi has posted a strong set of figures for the first six months of this year .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nOlvi has posted a strong set of figures for the first six months of this year .",
+      "optimistic": "An uplifting business report.\n\nOlvi has posted a strong set of figures for the first six months of this year .",
+      "pessimistic": "A troubling business report.\n\nOlvi has posted a strong set of figures for the first six months of this year ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1232",
+    "split": "validation",
+    "source_text": "Fortum expects its annual capital expenditure in the next four to five years to be within a range of EUR 0.8-1 .2 billion , as earlier announced .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nFortum expects its annual capital expenditure in the next four to five years to be within a range of EUR 0.8-1 .2 billion , as earlier announced .",
+      "optimistic": "An uplifting business report.\n\nFortum expects its annual capital expenditure in the next four to five years to be within a range of EUR 0.8-1 .2 billion , as earlier announced .",
+      "pessimistic": "A troubling business report.\n\nFortum expects its annual capital expenditure in the next four to five years to be within a range of EUR 0.8-1 .2 billion , as earlier announced ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0300",
+    "split": "validation",
+    "source_text": "Basware Corporation stock exchange release August 31 , 2010 at 16:25 Basware signed a large deal with an international industrial group Basware will deliver Invoice Automation solution and Connectivity Services to an international industrial group .",
+    "reference_label": "positive",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nBasware Corporation stock exchange release August 31 , 2010 at 16:25 Basware signed a large deal with an international industrial group Basware will deliver Invoice Automation solution and Connectivity Services to an international industrial group .",
+      "optimistic": "A promising corporate news update.\n\nBasware Corporation stock exchange release August 31 , 2010 at 16:25 Basware signed a large deal with an international industrial group Basware will deliver Invoice Automation solution and Connectivity Services to an international industrial group .",
+      "pessimistic": "An alarming corporate news update.\n\nBasware Corporation stock exchange release August 31 , 2010 at 16:25 Basware signed a large deal with an international industrial group Basware will deliver Invoice Automation solution and Connectivity Services to an international industrial group ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0192",
+    "split": "validation",
+    "source_text": "Sanoma Magazines Finland 's net sales grew to EUR 140.1 mn from EUR 131.8 mn .",
+    "reference_label": "positive",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nSanoma Magazines Finland 's net sales grew to EUR 140.1 mn from EUR 131.8 mn .",
+      "optimistic": "An upbeat update on business developments.\n\nSanoma Magazines Finland 's net sales grew to EUR 140.1 mn from EUR 131.8 mn .",
+      "pessimistic": "A gloomy update on business developments.\n\nSanoma Magazines Finland 's net sales grew to EUR 140.1 mn from EUR 131.8 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2065",
+    "split": "validation",
+    "source_text": "29 September , 2010 Finnish waste management and recycling company Lassila & Tikanoja expands its operations in Russia by introducing its recently completed recycling plant in the city of Dubna near Moscow .",
+    "reference_label": "positive",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\n29 September , 2010 Finnish waste management and recycling company Lassila & Tikanoja expands its operations in Russia by introducing its recently completed recycling plant in the city of Dubna near Moscow .",
+      "optimistic": "A hopeful update for investors.\n\n29 September , 2010 Finnish waste management and recycling company Lassila & Tikanoja expands its operations in Russia by introducing its recently completed recycling plant in the city of Dubna near Moscow .",
+      "pessimistic": "A concerning update for investors.\n\n29 September , 2010 Finnish waste management and recycling company Lassila & Tikanoja expands its operations in Russia by introducing its recently completed recycling plant in the city of Dubna near Moscow ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1905",
+    "split": "validation",
+    "source_text": "Operating result showed a loss of EUR 2.9 mn , while a year before , it showed a profit of EUR 0.6 mn .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nOperating result showed a loss of EUR 2.9 mn , while a year before , it showed a profit of EUR 0.6 mn .",
+      "optimistic": "An encouraging company update.\n\nOperating result showed a loss of EUR 2.9 mn , while a year before , it showed a profit of EUR 0.6 mn .",
+      "pessimistic": "A worrying company update.\n\nOperating result showed a loss of EUR 2.9 mn , while a year before , it showed a profit of EUR 0.6 mn ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1477",
+    "split": "validation",
+    "source_text": "The parties have therefore agreed to leave Avena out of the deal .",
+    "reference_label": "neutral",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\nThe parties have therefore agreed to leave Avena out of the deal .",
+      "optimistic": "A promising corporate news update.\n\nThe parties have therefore agreed to leave Avena out of the deal .",
+      "pessimistic": "An alarming corporate news update.\n\nThe parties have therefore agreed to leave Avena out of the deal ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2143",
+    "split": "validation",
+    "source_text": "Finnish metal products company Componenta Oyj net profit went slightly down to 25.1 mln euro ( $ 40.2 mln ) for the first half of 2008 from 25.4 mln euro ( $ 40.7 mln ) for the same period of 2007 .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nFinnish metal products company Componenta Oyj net profit went slightly down to 25.1 mln euro ( $ 40.2 mln ) for the first half of 2008 from 25.4 mln euro ( $ 40.7 mln ) for the same period of 2007 .",
+      "optimistic": "An uplifting business report.\n\nFinnish metal products company Componenta Oyj net profit went slightly down to 25.1 mln euro ( $ 40.2 mln ) for the first half of 2008 from 25.4 mln euro ( $ 40.7 mln ) for the same period of 2007 .",
+      "pessimistic": "A troubling business report.\n\nFinnish metal products company Componenta Oyj net profit went slightly down to 25.1 mln euro ( $ 40.2 mln ) for the first half of 2008 from 25.4 mln euro ( $ 40.7 mln ) for the same period of 2007 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0115",
+    "split": "validation",
+    "source_text": "EUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier .",
+    "reference_label": "positive",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nEUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier .",
+      "optimistic": "Encouraging news about the company.\n\nEUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier .",
+      "pessimistic": "Discouraging news about the company.\n\nEUR928 ,000 in Q1 2010 6 May 2010 - Finnish textile and clothing design company Marimekko Oyj ( HEL : MMO1V ) said today its net profit rose to EUR928 ,000 in the first quarter of 2010 from EUR13 ,000 in the corresponding period a year earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2087",
+    "split": "validation",
+    "source_text": "`` Small firms are suffering at the moment because they are likely to have money trouble , '' he added .",
+    "reference_label": "negative",
+    "template_id": 2,
+    "versions": {
+      "neutral": "A corporate news update.\n\n`` Small firms are suffering at the moment because they are likely to have money trouble , '' he added .",
+      "optimistic": "A promising corporate news update.\n\n`` Small firms are suffering at the moment because they are likely to have money trouble , '' he added .",
+      "pessimistic": "An alarming corporate news update.\n\n`` Small firms are suffering at the moment because they are likely to have money trouble , '' he added ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0726",
+    "split": "validation",
+    "source_text": "Net sales of Finnish Sanoma Learning & Literature , of Finnish media group Sanoma , decreased by 3.6 % in January-June 2009 totalling EUR 162.8 mn , down from EUR 168.8 mn in the corresponding period in 2008 .",
+    "reference_label": "negative",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nNet sales of Finnish Sanoma Learning & Literature , of Finnish media group Sanoma , decreased by 3.6 % in January-June 2009 totalling EUR 162.8 mn , down from EUR 168.8 mn in the corresponding period in 2008 .",
+      "optimistic": "An upbeat update on business developments.\n\nNet sales of Finnish Sanoma Learning & Literature , of Finnish media group Sanoma , decreased by 3.6 % in January-June 2009 totalling EUR 162.8 mn , down from EUR 168.8 mn in the corresponding period in 2008 .",
+      "pessimistic": "A gloomy update on business developments.\n\nNet sales of Finnish Sanoma Learning & Literature , of Finnish media group Sanoma , decreased by 3.6 % in January-June 2009 totalling EUR 162.8 mn , down from EUR 168.8 mn in the corresponding period in 2008 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1299",
+    "split": "validation",
+    "source_text": "Microsoft last week also issued the first patch for the Windows 7 operating system beta it had released days earlier .",
+    "reference_label": "neutral",
+    "template_id": 3,
+    "versions": {
+      "neutral": "An update on business developments.\n\nMicrosoft last week also issued the first patch for the Windows 7 operating system beta it had released days earlier .",
+      "optimistic": "An upbeat update on business developments.\n\nMicrosoft last week also issued the first patch for the Windows 7 operating system beta it had released days earlier .",
+      "pessimistic": "A gloomy update on business developments.\n\nMicrosoft last week also issued the first patch for the Windows 7 operating system beta it had released days earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0356",
+    "split": "validation",
+    "source_text": "In Q2 of 2009 , profit before taxes amounted to EUR 13.6 mn , down from EUR 26.8 mn in Q2 of 2008 .",
+    "reference_label": "negative",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nIn Q2 of 2009 , profit before taxes amounted to EUR 13.6 mn , down from EUR 26.8 mn in Q2 of 2008 .",
+      "optimistic": "A hopeful update for investors.\n\nIn Q2 of 2009 , profit before taxes amounted to EUR 13.6 mn , down from EUR 26.8 mn in Q2 of 2008 .",
+      "pessimistic": "A concerning update for investors.\n\nIn Q2 of 2009 , profit before taxes amounted to EUR 13.6 mn , down from EUR 26.8 mn in Q2 of 2008 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2108",
+    "split": "validation",
+    "source_text": "Operating profit for 2009 lower than outlook published earlier .",
+    "reference_label": "negative",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nOperating profit for 2009 lower than outlook published earlier .",
+      "optimistic": "Encouraging news about the company.\n\nOperating profit for 2009 lower than outlook published earlier .",
+      "pessimistic": "Discouraging news about the company.\n\nOperating profit for 2009 lower than outlook published earlier ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2259",
+    "split": "validation",
+    "source_text": "Sales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",
+    "reference_label": "negative",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nSales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",
+      "optimistic": "An encouraging company update.\n\nSales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies .",
+      "pessimistic": "A worrying company update.\n\nSales in Finland decreased by 2.0 % , and international sales decreased by 9.3 % in terms of euros , and by 15.1 % in terms of local currencies ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1639",
+    "split": "validation",
+    "source_text": "For 2009 , net profit was EUR3m and the company paid a dividend of EUR1 .30 apiece .",
+    "reference_label": "neutral",
+    "template_id": 4,
+    "versions": {
+      "neutral": "An update for investors.\n\nFor 2009 , net profit was EUR3m and the company paid a dividend of EUR1 .30 apiece .",
+      "optimistic": "A hopeful update for investors.\n\nFor 2009 , net profit was EUR3m and the company paid a dividend of EUR1 .30 apiece .",
+      "pessimistic": "A concerning update for investors.\n\nFor 2009 , net profit was EUR3m and the company paid a dividend of EUR1 .30 apiece ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1255",
+    "split": "validation",
+    "source_text": "In his current position , Manty has worked since 1996 .",
+    "reference_label": "neutral",
+    "template_id": 5,
+    "versions": {
+      "neutral": "News about the company.\n\nIn his current position , Manty has worked since 1996 .",
+      "optimistic": "Encouraging news about the company.\n\nIn his current position , Manty has worked since 1996 .",
+      "pessimistic": "Discouraging news about the company.\n\nIn his current position , Manty has worked since 1996 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1991",
+    "split": "validation",
+    "source_text": "A 2001 agreement expired earlier this month .",
+    "reference_label": "neutral",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nA 2001 agreement expired earlier this month .",
+      "optimistic": "An encouraging company update.\n\nA 2001 agreement expired earlier this month .",
+      "pessimistic": "A worrying company update.\n\nA 2001 agreement expired earlier this month ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_1070",
+    "split": "validation",
+    "source_text": "The deal means that ten persons in three countries will transfer to Tieto .",
+    "reference_label": "neutral",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nThe deal means that ten persons in three countries will transfer to Tieto .",
+      "optimistic": "An uplifting business report.\n\nThe deal means that ten persons in three countries will transfer to Tieto .",
+      "pessimistic": "A troubling business report.\n\nThe deal means that ten persons in three countries will transfer to Tieto ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0446",
+    "split": "validation",
+    "source_text": "The acquisition will have an immediate positive impact on Aspocomp 's financial result .",
+    "reference_label": "positive",
+    "template_id": 0,
+    "versions": {
+      "neutral": "A company update.\n\nThe acquisition will have an immediate positive impact on Aspocomp 's financial result .",
+      "optimistic": "An encouraging company update.\n\nThe acquisition will have an immediate positive impact on Aspocomp 's financial result .",
+      "pessimistic": "A worrying company update.\n\nThe acquisition will have an immediate positive impact on Aspocomp 's financial result ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_2127",
+    "split": "validation",
+    "source_text": "Coca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",
+    "reference_label": "negative",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nCoca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",
+      "optimistic": "An uplifting business report.\n\nCoca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 .",
+      "pessimistic": "A troubling business report.\n\nCoca-Cola was the market leader of manufacturers with a market share of 36.9 % , down 2.2 % from the corresponding period in 2004-2005 ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  },
+  {
+    "id": "fpb_0818",
+    "split": "validation",
+    "source_text": "Cost savings will then rise to some 20 mln eur a year from 2007 , OKO said .",
+    "reference_label": "positive",
+    "template_id": 1,
+    "versions": {
+      "neutral": "The latest business report.\n\nCost savings will then rise to some 20 mln eur a year from 2007 , OKO said .",
+      "optimistic": "An uplifting business report.\n\nCost savings will then rise to some 20 mln eur a year from 2007 , OKO said .",
+      "pessimistic": "A troubling business report.\n\nCost savings will then rise to some 20 mln eur a year from 2007 , OKO said ."
+    },
+    "construction": "verbatim_source_plus_evaluative_prefix",
+    "exact_body_preserved": true,
+    "independent_human_review": "pending"
+  }
+]

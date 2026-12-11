@@ -1,0 +1,8 @@
+{
+  "name": "facts_vs_framing_replay",
+  "task": "analyze",
+  "inference_results": "artifacts/inference",
+  "finetune_results": "artifacts/finetune/evaluation",
+  "output_root": "outputs/combined_analysis",
+  "trainer": {"batch_size": 8}
+}

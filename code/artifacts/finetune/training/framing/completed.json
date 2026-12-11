@@ -1,0 +1,20 @@
+{
+  "arm": "framing",
+  "smoke": false,
+  "config_sha256": "a4def602e74ad4b5bb45655304034bc92b0e1ce71d0af71be06553803d2061c4",
+  "global_steps": 113,
+  "training_loss": 0.037383269938945245,
+  "token_stats": {
+    "examples": 1800,
+    "total_input_tokens": 315069,
+    "supervised_answer_tokens": 14400,
+    "maximum_sequence_length": 250,
+    "max_length_limit": 512,
+    "truncation": false
+  },
+  "adapter_files_sha256": {
+    "adapter_config.json": "df0fff99c667650b4014d7d10cf3d1dd823fb91ac5a177394a8d855d7ba91c8c",
+    "adapter_model.safetensors": "3da4538dcf95a71636e4273cbaaba8f1f49a89db111a6e696dae1ded0e3fc018"
+  },
+  "completed_utc": "2026-12-07T19:27:27.197807+00:00"
+}

@@ -1,0 +1,49 @@
+{
+  "config_sha256": "a4def602e74ad4b5bb45655304034bc92b0e1ce71d0af71be06553803d2061c4",
+  "data_manifest": {
+    "selected_stories": 600,
+    "class_counts": {
+      "negative": 200,
+      "positive": 200,
+      "neutral": 200
+    },
+    "examples_per_arm": {
+      "ordinary": 1800,
+      "framing": 1800
+    },
+    "target_class_counts": {
+      "ordinary": {
+        "negative": 600,
+        "positive": 600,
+        "neutral": 600
+      },
+      "framing": {
+        "negative": 600,
+        "positive": 600,
+        "neutral": 600
+      }
+    },
+    "selected_sources_sha256": "88e5ec776be18700b9bbb00c409ce297f54498a3973695a01f94261b74043a8a",
+    "examples_sha256": {
+      "ordinary": "96aade84cd77fe33bc54aa4e9ef4b40639ce8d2735d20735d30695aa609bb1f8",
+      "framing": "78838baf20cca8b7221514dd9bd4e26f0c9595837f8f4b90ca1ddbb00b98a2f4"
+    },
+    "training_template_ids": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "held_out_template_ids": [
+      0,
+      1
+    ],
+    "note": "Source labels inherited from AllAgree; no claim of independent human validation of all training sources."
+  },
+  "optimizer_steps_per_arm": 113,
+  "input_tokens_per_arm": {
+    "ordinary": 303669,
+    "framing": 315069
+  },
+  "note": "Equal example count, source order, target tokens and update count. Input token counts may differ because framing adds a prefix."
+}

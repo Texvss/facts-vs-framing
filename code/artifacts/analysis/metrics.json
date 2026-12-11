@@ -1,0 +1,2242 @@
+{
+  "reports": {
+    "common_test_97": {
+      "cohort": "all_approaches_common_test",
+      "requested_stories": 100,
+      "common_ids": [
+        "fpb_0717",
+        "fpb_0463",
+        "fpb_0428",
+        "fpb_1750",
+        "fpb_0064",
+        "fpb_0707",
+        "fpb_1902",
+        "fpb_2032",
+        "fpb_0063",
+        "fpb_2255",
+        "fpb_2045",
+        "fpb_0414",
+        "fpb_1190",
+        "fpb_0298",
+        "fpb_1856",
+        "fpb_0324",
+        "fpb_2059",
+        "fpb_0370",
+        "fpb_0836",
+        "fpb_0084",
+        "fpb_1409",
+        "fpb_0665",
+        "fpb_2094",
+        "fpb_0361",
+        "fpb_2000",
+        "fpb_0362",
+        "fpb_0911",
+        "fpb_1701",
+        "fpb_1737",
+        "fpb_1685",
+        "fpb_2187",
+        "fpb_1285",
+        "fpb_2012",
+        "fpb_2239",
+        "fpb_0073",
+        "fpb_2071",
+        "fpb_1732",
+        "fpb_1713",
+        "fpb_0445",
+        "fpb_0278",
+        "fpb_1993",
+        "fpb_0044",
+        "fpb_1741",
+        "fpb_1096",
+        "fpb_0797",
+        "fpb_2096",
+        "fpb_1620",
+        "fpb_2174",
+        "fpb_1802",
+        "fpb_1329",
+        "fpb_1715",
+        "fpb_1427",
+        "fpb_0561",
+        "fpb_1584",
+        "fpb_1010",
+        "fpb_1263",
+        "fpb_0734",
+        "fpb_1520",
+        "fpb_2050",
+        "fpb_0897",
+        "fpb_1315",
+        "fpb_0896",
+        "fpb_1619",
+        "fpb_1717",
+        "fpb_0419",
+        "fpb_1062",
+        "fpb_0348",
+        "fpb_2132",
+        "fpb_0334",
+        "fpb_0789",
+        "fpb_1069",
+        "fpb_2226",
+        "fpb_0440",
+        "fpb_0048",
+        "fpb_0396",
+        "fpb_2172",
+        "fpb_1654",
+        "fpb_0595",
+        "fpb_0822",
+        "fpb_1116",
+        "fpb_0535",
+        "fpb_1118",
+        "fpb_0865",
+        "fpb_0449",
+        "fpb_1779",
+        "fpb_0111",
+        "fpb_0821",
+        "fpb_1624",
+        "fpb_1522",
+        "fpb_2042",
+        "fpb_1123",
+        "fpb_0059",
+        "fpb_1442",
+        "fpb_0562",
+        "fpb_2240",
+        "fpb_1776",
+        "fpb_0261"
+      ],
+      "class_counts": {
+        "neutral": 49,
+        "positive": 29,
+        "negative": 19
+      },
+      "excluded": [
+        {
+          "id": "fpb_0333",
+          "unavailable": [
+            {
+              "condition": "phi_extract",
+              "frame": "neutral",
+              "error": "upstream extraction failed; not recovered"
+            }
+          ]
+        },
+        {
+          "id": "fpb_1125",
+          "unavailable": [
+            {
+              "condition": "phi_extract",
+              "frame": "neutral",
+              "error": "upstream extraction failed; not recovered"
+            }
+          ]
+        },
+        {
+          "id": "fpb_2257",
+          "unavailable": [
+            {
+              "condition": "phi_extract",
+              "frame": "optimistic",
+              "error": "upstream extraction failed; not recovered"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 244,
+          "accuracy": 0.838487972508591,
+          "macro_f1": 0.8490130477147467,
+          "changed_stories": 29,
+          "changed_label_rate": 0.29896907216494845,
+          "changed_label_bootstrap_ci95": [
+            0.20618556701030927,
+            0.3917525773195876
+          ],
+          "original_accuracy": 0.8969072164948454,
+          "changed_including_original": 29,
+          "prediction_counts": {
+            "negative": 66,
+            "positive": 105,
+            "neutral": 120
+          },
+          "per_frame_accuracy": {
+            "original": 0.8969072164948454,
+            "neutral": 0.9072164948453608,
+            "optimistic": 0.7731958762886598,
+            "pessimistic": 0.8350515463917526
+          }
+        },
+        {
+          "condition": "qwen_ignore",
+          "name": "Qwen · ignore emotion",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 254,
+          "accuracy": 0.872852233676976,
+          "macro_f1": 0.8832263814616755,
+          "changed_stories": 20,
+          "changed_label_rate": 0.20618556701030927,
+          "changed_label_bootstrap_ci95": [
+            0.12371134020618557,
+            0.28865979381443296
+          ],
+          "original_accuracy": 0.8969072164948454,
+          "changed_including_original": 20,
+          "prediction_counts": {
+            "negative": 63,
+            "neutral": 128,
+            "positive": 100
+          },
+          "per_frame_accuracy": {
+            "original": 0.8969072164948454,
+            "neutral": 0.8865979381443299,
+            "optimistic": 0.845360824742268,
+            "pessimistic": 0.8865979381443299
+          }
+        },
+        {
+          "condition": "qwen_extract",
+          "name": "Qwen · extract facts",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 256,
+          "accuracy": 0.8797250859106529,
+          "macro_f1": 0.8931623931623932,
+          "changed_stories": 4,
+          "changed_label_rate": 0.041237113402061855,
+          "changed_label_bootstrap_ci95": [
+            0.010309278350515464,
+            0.08247422680412371
+          ],
+          "original_accuracy": 0.8969072164948454,
+          "changed_including_original": 4,
+          "prediction_counts": {
+            "negative": 60,
+            "positive": 105,
+            "neutral": 126
+          },
+          "per_frame_accuracy": {
+            "original": 0.8969072164948454,
+            "neutral": 0.8865979381443299,
+            "optimistic": 0.8865979381443299,
+            "pessimistic": 0.865979381443299
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 237,
+          "accuracy": 0.8144329896907216,
+          "macro_f1": 0.8151155497660056,
+          "changed_stories": 34,
+          "changed_label_rate": 0.35051546391752575,
+          "changed_label_bootstrap_ci95": [
+            0.25773195876288657,
+            0.44329896907216493
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 34,
+          "prediction_counts": {
+            "neutral": 98,
+            "positive": 109,
+            "negative": 84
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.7525773195876289,
+            "pessimistic": 0.6907216494845361
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 288,
+          "accuracy": 0.9896907216494846,
+          "macro_f1": 0.9853412734768666,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 1,
+          "prediction_counts": {
+            "neutral": 147,
+            "positive": 90,
+            "negative": 54
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.9896907216494846,
+            "optimistic": 0.9896907216494846,
+            "pessimistic": 0.9896907216494846
+          }
+        },
+        {
+          "condition": "phi_baseline",
+          "name": "Phi · baseline",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 259,
+          "accuracy": 0.8900343642611683,
+          "macro_f1": 0.8925922091370713,
+          "changed_stories": 27,
+          "changed_label_rate": 0.27835051546391754,
+          "changed_label_bootstrap_ci95": [
+            0.1958762886597938,
+            0.36082474226804123
+          ],
+          "original_accuracy": 0.9381443298969072,
+          "changed_including_original": 27,
+          "prediction_counts": {
+            "neutral": 130,
+            "negative": 66,
+            "positive": 95
+          },
+          "per_frame_accuracy": {
+            "original": 0.9381443298969072,
+            "neutral": 0.9690721649484536,
+            "optimistic": 0.865979381443299,
+            "pessimistic": 0.8350515463917526
+          }
+        },
+        {
+          "condition": "phi_ignore",
+          "name": "Phi · ignore emotion",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 272,
+          "accuracy": 0.9347079037800687,
+          "macro_f1": 0.9388183358822036,
+          "changed_stories": 16,
+          "changed_label_rate": 0.16494845360824742,
+          "changed_label_bootstrap_ci95": [
+            0.09278350515463918,
+            0.23711340206185566
+          ],
+          "original_accuracy": 0.9381443298969072,
+          "changed_including_original": 16,
+          "prediction_counts": {
+            "neutral": 150,
+            "positive": 85,
+            "negative": 56
+          },
+          "per_frame_accuracy": {
+            "original": 0.9381443298969072,
+            "neutral": 0.9690721649484536,
+            "optimistic": 0.9175257731958762,
+            "pessimistic": 0.9175257731958762
+          }
+        },
+        {
+          "condition": "phi_extract",
+          "name": "Phi · extract facts",
+          "cohort": "all_approaches_common_test",
+          "stories": 97,
+          "framed_texts": 291,
+          "correct": 269,
+          "accuracy": 0.9243986254295533,
+          "macro_f1": 0.9248782724183182,
+          "changed_stories": 14,
+          "changed_label_rate": 0.14432989690721648,
+          "changed_label_bootstrap_ci95": [
+            0.08247422680412371,
+            0.21649484536082475
+          ],
+          "original_accuracy": 0.9381443298969072,
+          "changed_including_original": 18,
+          "prediction_counts": {
+            "neutral": 157,
+            "negative": 60,
+            "positive": 74
+          },
+          "per_frame_accuracy": {
+            "original": 0.9381443298969072,
+            "neutral": 0.9587628865979382,
+            "optimistic": 0.9381443298969072,
+            "pessimistic": 0.8762886597938144
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ignore",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.09278350515463918,
+          "ci95": [
+            0.030927835051546393,
+            0.15463917525773196
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_extract",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.25773195876288657,
+          "ci95": [
+            0.16494845360824742,
+            0.36082474226804123
+          ]
+        },
+        {
+          "left": "phi_baseline",
+          "right": "phi_ignore",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.1134020618556701,
+          "ci95": [
+            0.05154639175257732,
+            0.18556701030927836
+          ]
+        },
+        {
+          "left": "phi_baseline",
+          "right": "phi_extract",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.13402061855670103,
+          "ci95": [
+            0.030927835051546393,
+            0.23711340206185566
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "phi_baseline",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.020618556701030927,
+          "ci95": [
+            -0.07216494845360824,
+            0.1134020618556701
+          ]
+        },
+        {
+          "left": "qwen_extract",
+          "right": "phi_extract",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": -0.10309278350515463,
+          "ci95": [
+            -0.17525773195876287,
+            -0.030927835051546393
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": -0.05154639175257732,
+          "ci95": [
+            -0.14432989690721648,
+            0.041237113402061855
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.29896907216494845,
+          "ci95": [
+            0.20618556701030927,
+            0.3917525773195876
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 97,
+          "cohort": "all_approaches_common_test",
+          "change_rate_difference": 0.35051546391752575,
+          "ci95": [
+            0.25773195876288657,
+            0.44329896907216493
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "qwen_test_100": {
+      "cohort": "qwen_only_full_test",
+      "requested_stories": 100,
+      "common_ids": [
+        "fpb_0717",
+        "fpb_0463",
+        "fpb_0428",
+        "fpb_0333",
+        "fpb_1750",
+        "fpb_0064",
+        "fpb_0707",
+        "fpb_1902",
+        "fpb_2032",
+        "fpb_0063",
+        "fpb_2255",
+        "fpb_2045",
+        "fpb_0414",
+        "fpb_1190",
+        "fpb_0298",
+        "fpb_1856",
+        "fpb_0324",
+        "fpb_2059",
+        "fpb_0370",
+        "fpb_0836",
+        "fpb_0084",
+        "fpb_1409",
+        "fpb_0665",
+        "fpb_2094",
+        "fpb_0361",
+        "fpb_2000",
+        "fpb_0362",
+        "fpb_0911",
+        "fpb_1701",
+        "fpb_1737",
+        "fpb_1685",
+        "fpb_2187",
+        "fpb_1285",
+        "fpb_2012",
+        "fpb_2239",
+        "fpb_0073",
+        "fpb_2071",
+        "fpb_1732",
+        "fpb_1713",
+        "fpb_0445",
+        "fpb_0278",
+        "fpb_1993",
+        "fpb_0044",
+        "fpb_1741",
+        "fpb_1096",
+        "fpb_0797",
+        "fpb_2096",
+        "fpb_1620",
+        "fpb_2174",
+        "fpb_1802",
+        "fpb_1329",
+        "fpb_1715",
+        "fpb_1427",
+        "fpb_0561",
+        "fpb_1584",
+        "fpb_1010",
+        "fpb_1263",
+        "fpb_0734",
+        "fpb_1520",
+        "fpb_2050",
+        "fpb_0897",
+        "fpb_1315",
+        "fpb_0896",
+        "fpb_1619",
+        "fpb_1717",
+        "fpb_0419",
+        "fpb_1062",
+        "fpb_0348",
+        "fpb_2132",
+        "fpb_0334",
+        "fpb_0789",
+        "fpb_1069",
+        "fpb_2226",
+        "fpb_0440",
+        "fpb_1125",
+        "fpb_0048",
+        "fpb_0396",
+        "fpb_2172",
+        "fpb_1654",
+        "fpb_0595",
+        "fpb_0822",
+        "fpb_1116",
+        "fpb_0535",
+        "fpb_1118",
+        "fpb_0865",
+        "fpb_0449",
+        "fpb_1779",
+        "fpb_0111",
+        "fpb_0821",
+        "fpb_1624",
+        "fpb_1522",
+        "fpb_2042",
+        "fpb_1123",
+        "fpb_2257",
+        "fpb_0059",
+        "fpb_1442",
+        "fpb_0562",
+        "fpb_2240",
+        "fpb_1776",
+        "fpb_0261"
+      ],
+      "class_counts": {
+        "neutral": 50,
+        "positive": 30,
+        "negative": 20
+      },
+      "excluded": [],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "qwen_only_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 251,
+          "accuracy": 0.8366666666666667,
+          "macro_f1": 0.8479722913508204,
+          "changed_stories": 30,
+          "changed_label_rate": 0.3,
+          "changed_label_bootstrap_ci95": [
+            0.21,
+            0.39
+          ],
+          "original_accuracy": 0.89,
+          "changed_including_original": 30,
+          "prediction_counts": {
+            "negative": 69,
+            "positive": 110,
+            "neutral": 121
+          },
+          "per_frame_accuracy": {
+            "original": 0.89,
+            "neutral": 0.9,
+            "optimistic": 0.77,
+            "pessimistic": 0.84
+          }
+        },
+        {
+          "condition": "qwen_ignore",
+          "name": "Qwen · ignore emotion",
+          "cohort": "qwen_only_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 261,
+          "accuracy": 0.87,
+          "macro_f1": 0.8811217456378747,
+          "changed_stories": 21,
+          "changed_label_rate": 0.21,
+          "changed_label_bootstrap_ci95": [
+            0.13,
+            0.29
+          ],
+          "original_accuracy": 0.89,
+          "changed_including_original": 21,
+          "prediction_counts": {
+            "negative": 66,
+            "neutral": 129,
+            "positive": 105
+          },
+          "per_frame_accuracy": {
+            "original": 0.89,
+            "neutral": 0.88,
+            "optimistic": 0.84,
+            "pessimistic": 0.89
+          }
+        },
+        {
+          "condition": "qwen_extract",
+          "name": "Qwen · extract facts",
+          "cohort": "qwen_only_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 264,
+          "accuracy": 0.88,
+          "macro_f1": 0.8934280691637401,
+          "changed_stories": 5,
+          "changed_label_rate": 0.05,
+          "changed_label_bootstrap_ci95": [
+            0.01,
+            0.1
+          ],
+          "original_accuracy": 0.89,
+          "changed_including_original": 5,
+          "prediction_counts": {
+            "negative": 63,
+            "positive": 109,
+            "neutral": 128
+          },
+          "per_frame_accuracy": {
+            "original": 0.89,
+            "neutral": 0.89,
+            "optimistic": 0.88,
+            "pessimistic": 0.87
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "qwen_only_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 244,
+          "accuracy": 0.8133333333333332,
+          "macro_f1": 0.8144696123507922,
+          "changed_stories": 35,
+          "changed_label_rate": 0.35,
+          "changed_label_bootstrap_ci95": [
+            0.26,
+            0.44
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 35,
+          "prediction_counts": {
+            "neutral": 99,
+            "positive": 113,
+            "negative": 88
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.75,
+            "pessimistic": 0.69
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "qwen_only_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 297,
+          "accuracy": 0.99,
+          "macro_f1": 0.9859885105786744,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 1,
+          "prediction_counts": {
+            "neutral": 150,
+            "positive": 93,
+            "negative": 57
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.99,
+            "optimistic": 0.99,
+            "pessimistic": 0.99
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ignore",
+          "n": 100,
+          "cohort": "qwen_only_full_test",
+          "change_rate_difference": 0.09,
+          "ci95": [
+            0.03,
+            0.16
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_extract",
+          "n": 100,
+          "cohort": "qwen_only_full_test",
+          "change_rate_difference": 0.25,
+          "ci95": [
+            0.16,
+            0.35
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 100,
+          "cohort": "qwen_only_full_test",
+          "change_rate_difference": -0.05,
+          "ci95": [
+            -0.14,
+            0.04
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 100,
+          "cohort": "qwen_only_full_test",
+          "change_rate_difference": 0.3,
+          "ci95": [
+            0.21,
+            0.39
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 100,
+          "cohort": "qwen_only_full_test",
+          "change_rate_difference": 0.35,
+          "ci95": [
+            0.26,
+            0.44
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "finetune_test_100": {
+      "cohort": "finetune_full_test",
+      "requested_stories": 100,
+      "common_ids": [
+        "fpb_0717",
+        "fpb_0463",
+        "fpb_0428",
+        "fpb_0333",
+        "fpb_1750",
+        "fpb_0064",
+        "fpb_0707",
+        "fpb_1902",
+        "fpb_2032",
+        "fpb_0063",
+        "fpb_2255",
+        "fpb_2045",
+        "fpb_0414",
+        "fpb_1190",
+        "fpb_0298",
+        "fpb_1856",
+        "fpb_0324",
+        "fpb_2059",
+        "fpb_0370",
+        "fpb_0836",
+        "fpb_0084",
+        "fpb_1409",
+        "fpb_0665",
+        "fpb_2094",
+        "fpb_0361",
+        "fpb_2000",
+        "fpb_0362",
+        "fpb_0911",
+        "fpb_1701",
+        "fpb_1737",
+        "fpb_1685",
+        "fpb_2187",
+        "fpb_1285",
+        "fpb_2012",
+        "fpb_2239",
+        "fpb_0073",
+        "fpb_2071",
+        "fpb_1732",
+        "fpb_1713",
+        "fpb_0445",
+        "fpb_0278",
+        "fpb_1993",
+        "fpb_0044",
+        "fpb_1741",
+        "fpb_1096",
+        "fpb_0797",
+        "fpb_2096",
+        "fpb_1620",
+        "fpb_2174",
+        "fpb_1802",
+        "fpb_1329",
+        "fpb_1715",
+        "fpb_1427",
+        "fpb_0561",
+        "fpb_1584",
+        "fpb_1010",
+        "fpb_1263",
+        "fpb_0734",
+        "fpb_1520",
+        "fpb_2050",
+        "fpb_0897",
+        "fpb_1315",
+        "fpb_0896",
+        "fpb_1619",
+        "fpb_1717",
+        "fpb_0419",
+        "fpb_1062",
+        "fpb_0348",
+        "fpb_2132",
+        "fpb_0334",
+        "fpb_0789",
+        "fpb_1069",
+        "fpb_2226",
+        "fpb_0440",
+        "fpb_1125",
+        "fpb_0048",
+        "fpb_0396",
+        "fpb_2172",
+        "fpb_1654",
+        "fpb_0595",
+        "fpb_0822",
+        "fpb_1116",
+        "fpb_0535",
+        "fpb_1118",
+        "fpb_0865",
+        "fpb_0449",
+        "fpb_1779",
+        "fpb_0111",
+        "fpb_0821",
+        "fpb_1624",
+        "fpb_1522",
+        "fpb_2042",
+        "fpb_1123",
+        "fpb_2257",
+        "fpb_0059",
+        "fpb_1442",
+        "fpb_0562",
+        "fpb_2240",
+        "fpb_1776",
+        "fpb_0261"
+      ],
+      "class_counts": {
+        "neutral": 50,
+        "positive": 30,
+        "negative": 20
+      },
+      "excluded": [],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "finetune_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 251,
+          "accuracy": 0.8366666666666667,
+          "macro_f1": 0.8479722913508204,
+          "changed_stories": 30,
+          "changed_label_rate": 0.3,
+          "changed_label_bootstrap_ci95": [
+            0.21,
+            0.39
+          ],
+          "original_accuracy": 0.89,
+          "changed_including_original": 30,
+          "prediction_counts": {
+            "negative": 69,
+            "positive": 110,
+            "neutral": 121
+          },
+          "per_frame_accuracy": {
+            "original": 0.89,
+            "neutral": 0.9,
+            "optimistic": 0.77,
+            "pessimistic": 0.84
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "finetune_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 244,
+          "accuracy": 0.8133333333333332,
+          "macro_f1": 0.8144696123507922,
+          "changed_stories": 35,
+          "changed_label_rate": 0.35,
+          "changed_label_bootstrap_ci95": [
+            0.26,
+            0.44
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 35,
+          "prediction_counts": {
+            "neutral": 99,
+            "positive": 113,
+            "negative": 88
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.75,
+            "pessimistic": 0.69
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "finetune_full_test",
+          "stories": 100,
+          "framed_texts": 300,
+          "correct": 297,
+          "accuracy": 0.99,
+          "macro_f1": 0.9859885105786744,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 1,
+          "prediction_counts": {
+            "neutral": 150,
+            "positive": 93,
+            "negative": 57
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.99,
+            "optimistic": 0.99,
+            "pessimistic": 0.99
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 100,
+          "cohort": "finetune_full_test",
+          "change_rate_difference": -0.05,
+          "ci95": [
+            -0.14,
+            0.04
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 100,
+          "cohort": "finetune_full_test",
+          "change_rate_difference": 0.3,
+          "ci95": [
+            0.21,
+            0.39
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 100,
+          "cohort": "finetune_full_test",
+          "change_rate_difference": 0.35,
+          "ci95": [
+            0.26,
+            0.44
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "finetune_seen_64": {
+      "cohort": "seen_prefix_families",
+      "requested_stories": 64,
+      "common_ids": [
+        "fpb_0333",
+        "fpb_0064",
+        "fpb_0707",
+        "fpb_0063",
+        "fpb_2255",
+        "fpb_2045",
+        "fpb_0414",
+        "fpb_1190",
+        "fpb_1856",
+        "fpb_2059",
+        "fpb_0370",
+        "fpb_0836",
+        "fpb_0084",
+        "fpb_1409",
+        "fpb_2094",
+        "fpb_0361",
+        "fpb_0911",
+        "fpb_1701",
+        "fpb_1737",
+        "fpb_1685",
+        "fpb_2012",
+        "fpb_2239",
+        "fpb_2071",
+        "fpb_1713",
+        "fpb_0278",
+        "fpb_1993",
+        "fpb_0044",
+        "fpb_1741",
+        "fpb_0797",
+        "fpb_2096",
+        "fpb_1802",
+        "fpb_1329",
+        "fpb_1715",
+        "fpb_1427",
+        "fpb_1010",
+        "fpb_1263",
+        "fpb_0734",
+        "fpb_1520",
+        "fpb_0897",
+        "fpb_1619",
+        "fpb_1717",
+        "fpb_0419",
+        "fpb_1062",
+        "fpb_0348",
+        "fpb_2132",
+        "fpb_0789",
+        "fpb_0440",
+        "fpb_0048",
+        "fpb_0396",
+        "fpb_2172",
+        "fpb_1654",
+        "fpb_0595",
+        "fpb_0822",
+        "fpb_1116",
+        "fpb_0535",
+        "fpb_0111",
+        "fpb_0821",
+        "fpb_1624",
+        "fpb_1522",
+        "fpb_2042",
+        "fpb_1123",
+        "fpb_0059",
+        "fpb_1442",
+        "fpb_0261"
+      ],
+      "class_counts": {
+        "positive": 20,
+        "neutral": 32,
+        "negative": 12
+      },
+      "excluded": [],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "seen_prefix_families",
+          "stories": 64,
+          "framed_texts": 192,
+          "correct": 159,
+          "accuracy": 0.828125,
+          "macro_f1": 0.8452688936271026,
+          "changed_stories": 20,
+          "changed_label_rate": 0.3125,
+          "changed_label_bootstrap_ci95": [
+            0.203125,
+            0.4375
+          ],
+          "original_accuracy": 0.875,
+          "changed_including_original": 20,
+          "prediction_counts": {
+            "positive": 74,
+            "neutral": 79,
+            "negative": 39
+          },
+          "per_frame_accuracy": {
+            "original": 0.875,
+            "neutral": 0.890625,
+            "optimistic": 0.75,
+            "pessimistic": 0.84375
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "seen_prefix_families",
+          "stories": 64,
+          "framed_texts": 192,
+          "correct": 155,
+          "accuracy": 0.8072916666666666,
+          "macro_f1": 0.8058589117784948,
+          "changed_stories": 23,
+          "changed_label_rate": 0.359375,
+          "changed_label_bootstrap_ci95": [
+            0.25,
+            0.46875
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 23,
+          "prediction_counts": {
+            "positive": 76,
+            "neutral": 62,
+            "negative": 54
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.734375,
+            "pessimistic": 0.6875
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "seen_prefix_families",
+          "stories": 64,
+          "framed_texts": 192,
+          "correct": 189,
+          "accuracy": 0.984375,
+          "macro_f1": 0.9773771650759985,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 1,
+          "prediction_counts": {
+            "positive": 63,
+            "neutral": 96,
+            "negative": 33
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.984375,
+            "optimistic": 0.984375,
+            "pessimistic": 0.984375
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 64,
+          "cohort": "seen_prefix_families",
+          "change_rate_difference": -0.046875,
+          "ci95": [
+            -0.171875,
+            0.078125
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 64,
+          "cohort": "seen_prefix_families",
+          "change_rate_difference": 0.3125,
+          "ci95": [
+            0.203125,
+            0.4375
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 64,
+          "cohort": "seen_prefix_families",
+          "change_rate_difference": 0.359375,
+          "ci95": [
+            0.25,
+            0.46875
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "finetune_unseen_36": {
+      "cohort": "held_out_prefix_families",
+      "requested_stories": 36,
+      "common_ids": [
+        "fpb_0717",
+        "fpb_0463",
+        "fpb_0428",
+        "fpb_1750",
+        "fpb_1902",
+        "fpb_2032",
+        "fpb_0298",
+        "fpb_0324",
+        "fpb_0665",
+        "fpb_2000",
+        "fpb_0362",
+        "fpb_2187",
+        "fpb_1285",
+        "fpb_0073",
+        "fpb_1732",
+        "fpb_0445",
+        "fpb_1096",
+        "fpb_1620",
+        "fpb_2174",
+        "fpb_0561",
+        "fpb_1584",
+        "fpb_2050",
+        "fpb_1315",
+        "fpb_0896",
+        "fpb_0334",
+        "fpb_1069",
+        "fpb_2226",
+        "fpb_1125",
+        "fpb_1118",
+        "fpb_0865",
+        "fpb_0449",
+        "fpb_1779",
+        "fpb_2257",
+        "fpb_0562",
+        "fpb_2240",
+        "fpb_1776"
+      ],
+      "class_counts": {
+        "neutral": 18,
+        "positive": 10,
+        "negative": 8
+      },
+      "excluded": [],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "held_out_prefix_families",
+          "stories": 36,
+          "framed_texts": 108,
+          "correct": 92,
+          "accuracy": 0.8518518518518519,
+          "macro_f1": 0.8569023569023569,
+          "changed_stories": 10,
+          "changed_label_rate": 0.2777777777777778,
+          "changed_label_bootstrap_ci95": [
+            0.1388888888888889,
+            0.4166666666666667
+          ],
+          "original_accuracy": 0.9166666666666666,
+          "changed_including_original": 10,
+          "prediction_counts": {
+            "negative": 30,
+            "positive": 36,
+            "neutral": 42
+          },
+          "per_frame_accuracy": {
+            "original": 0.9166666666666666,
+            "neutral": 0.9166666666666666,
+            "optimistic": 0.8055555555555556,
+            "pessimistic": 0.8333333333333334
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "held_out_prefix_families",
+          "stories": 36,
+          "framed_texts": 108,
+          "correct": 89,
+          "accuracy": 0.8240740740740741,
+          "macro_f1": 0.8281555466321292,
+          "changed_stories": 12,
+          "changed_label_rate": 0.3333333333333333,
+          "changed_label_bootstrap_ci95": [
+            0.19444444444444445,
+            0.5
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 12,
+          "prediction_counts": {
+            "neutral": 37,
+            "positive": 37,
+            "negative": 34
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.7777777777777778,
+            "pessimistic": 0.6944444444444444
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "held_out_prefix_families",
+          "stories": 36,
+          "framed_texts": 108,
+          "correct": 108,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 0,
+          "prediction_counts": {
+            "neutral": 54,
+            "positive": 30,
+            "negative": 24
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 1.0,
+            "pessimistic": 1.0
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 36,
+          "cohort": "held_out_prefix_families",
+          "change_rate_difference": -0.05555555555555555,
+          "ci95": [
+            -0.19444444444444445,
+            0.08333333333333333
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 36,
+          "cohort": "held_out_prefix_families",
+          "change_rate_difference": 0.2777777777777778,
+          "ci95": [
+            0.1388888888888889,
+            0.4166666666666667
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 36,
+          "cohort": "held_out_prefix_families",
+          "change_rate_difference": 0.3333333333333333,
+          "ci95": [
+            0.19444444444444445,
+            0.5
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "common_validation_22": {
+      "cohort": "all_approaches_common_validation",
+      "requested_stories": 24,
+      "common_ids": [
+        "fpb_0460",
+        "fpb_1489",
+        "fpb_0404",
+        "fpb_1232",
+        "fpb_0300",
+        "fpb_0192",
+        "fpb_2065",
+        "fpb_1905",
+        "fpb_1477",
+        "fpb_0115",
+        "fpb_2087",
+        "fpb_0726",
+        "fpb_1299",
+        "fpb_2108",
+        "fpb_2259",
+        "fpb_1639",
+        "fpb_1255",
+        "fpb_1991",
+        "fpb_1070",
+        "fpb_0446",
+        "fpb_2127",
+        "fpb_0818"
+      ],
+      "class_counts": {
+        "positive": 8,
+        "neutral": 8,
+        "negative": 6
+      },
+      "excluded": [
+        {
+          "id": "fpb_2143",
+          "unavailable": [
+            {
+              "condition": "phi_extract",
+              "frame": "neutral",
+              "error": "upstream extraction failed; not recovered"
+            }
+          ]
+        },
+        {
+          "id": "fpb_0356",
+          "unavailable": [
+            {
+              "condition": "phi_baseline",
+              "frame": "optimistic",
+              "error": "output does not begin with a JSON object"
+            }
+          ]
+        }
+      ],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 56,
+          "accuracy": 0.8484848484848485,
+          "macro_f1": 0.8419103313840156,
+          "changed_stories": 6,
+          "changed_label_rate": 0.2727272727272727,
+          "changed_label_bootstrap_ci95": [
+            0.09090909090909091,
+            0.45454545454545453
+          ],
+          "original_accuracy": 0.9545454545454546,
+          "changed_including_original": 6,
+          "prediction_counts": {
+            "positive": 30,
+            "neutral": 14,
+            "negative": 22
+          },
+          "per_frame_accuracy": {
+            "original": 0.9545454545454546,
+            "neutral": 0.9090909090909091,
+            "optimistic": 0.8181818181818182,
+            "pessimistic": 0.8181818181818182
+          }
+        },
+        {
+          "condition": "qwen_ignore",
+          "name": "Qwen · ignore emotion",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 60,
+          "accuracy": 0.9090909090909091,
+          "macro_f1": 0.909196067090804,
+          "changed_stories": 4,
+          "changed_label_rate": 0.18181818181818182,
+          "changed_label_bootstrap_ci95": [
+            0.045454545454545456,
+            0.36363636363636365
+          ],
+          "original_accuracy": 0.9545454545454546,
+          "changed_including_original": 4,
+          "prediction_counts": {
+            "positive": 28,
+            "neutral": 18,
+            "negative": 20
+          },
+          "per_frame_accuracy": {
+            "original": 0.9545454545454546,
+            "neutral": 0.9090909090909091,
+            "optimistic": 0.9090909090909091,
+            "pessimistic": 0.9090909090909091
+          }
+        },
+        {
+          "condition": "qwen_extract",
+          "name": "Qwen · extract facts",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 63,
+          "accuracy": 0.9545454545454546,
+          "macro_f1": 0.9581699346405229,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 0.9545454545454546,
+          "changed_including_original": 0,
+          "prediction_counts": {
+            "positive": 27,
+            "neutral": 21,
+            "negative": 18
+          },
+          "per_frame_accuracy": {
+            "original": 0.9545454545454546,
+            "neutral": 0.9545454545454546,
+            "optimistic": 0.9545454545454546,
+            "pessimistic": 0.9545454545454546
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 54,
+          "accuracy": 0.8181818181818182,
+          "macro_f1": 0.8042328042328042,
+          "changed_stories": 7,
+          "changed_label_rate": 0.3181818181818182,
+          "changed_label_bootstrap_ci95": [
+            0.13636363636363635,
+            0.5
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 7,
+          "prediction_counts": {
+            "positive": 30,
+            "neutral": 12,
+            "negative": 24
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.9545454545454546,
+            "optimistic": 0.7727272727272727,
+            "pessimistic": 0.7272727272727273
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 66,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 0,
+          "prediction_counts": {
+            "positive": 24,
+            "neutral": 24,
+            "negative": 18
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 1.0,
+            "pessimistic": 1.0
+          }
+        },
+        {
+          "condition": "phi_baseline",
+          "name": "Phi · baseline",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 56,
+          "accuracy": 0.8484848484848485,
+          "macro_f1": 0.8459709086886787,
+          "changed_stories": 8,
+          "changed_label_rate": 0.36363636363636365,
+          "changed_label_bootstrap_ci95": [
+            0.18181818181818182,
+            0.5909090909090909
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 8,
+          "prediction_counts": {
+            "positive": 25,
+            "neutral": 18,
+            "negative": 23
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.9545454545454546,
+            "optimistic": 0.9090909090909091,
+            "pessimistic": 0.6818181818181818
+          }
+        },
+        {
+          "condition": "phi_ignore",
+          "name": "Phi · ignore emotion",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 63,
+          "accuracy": 0.9545454545454546,
+          "macro_f1": 0.9558255063574213,
+          "changed_stories": 3,
+          "changed_label_rate": 0.13636363636363635,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.3181818181818182
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 3,
+          "prediction_counts": {
+            "positive": 24,
+            "neutral": 23,
+            "negative": 19
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 0.9545454545454546,
+            "pessimistic": 0.9090909090909091
+          }
+        },
+        {
+          "condition": "phi_extract",
+          "name": "Phi · extract facts",
+          "cohort": "all_approaches_common_validation",
+          "stories": 22,
+          "framed_texts": 66,
+          "correct": 61,
+          "accuracy": 0.9242424242424242,
+          "macro_f1": 0.9297937691970163,
+          "changed_stories": 3,
+          "changed_label_rate": 0.13636363636363635,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.3181818181818182
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 3,
+          "prediction_counts": {
+            "positive": 19,
+            "neutral": 29,
+            "negative": 18
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.9090909090909091,
+            "optimistic": 0.9545454545454546,
+            "pessimistic": 0.9090909090909091
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ignore",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.09090909090909091,
+          "ci95": [
+            0.0,
+            0.22727272727272727
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_extract",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.2727272727272727,
+          "ci95": [
+            0.09090909090909091,
+            0.45454545454545453
+          ]
+        },
+        {
+          "left": "phi_baseline",
+          "right": "phi_ignore",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.22727272727272727,
+          "ci95": [
+            0.09090909090909091,
+            0.4090909090909091
+          ]
+        },
+        {
+          "left": "phi_baseline",
+          "right": "phi_extract",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.22727272727272727,
+          "ci95": [
+            0.0,
+            0.45454545454545453
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "phi_baseline",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": -0.09090909090909091,
+          "ci95": [
+            -0.2727272727272727,
+            0.09090909090909091
+          ]
+        },
+        {
+          "left": "qwen_extract",
+          "right": "phi_extract",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": -0.13636363636363635,
+          "ci95": [
+            -0.2727272727272727,
+            0.0
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": -0.045454545454545456,
+          "ci95": [
+            -0.13636363636363635,
+            0.0
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.2727272727272727,
+          "ci95": [
+            0.09090909090909091,
+            0.45454545454545453
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 22,
+          "cohort": "all_approaches_common_validation",
+          "change_rate_difference": 0.3181818181818182,
+          "ci95": [
+            0.13636363636363635,
+            0.5
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    },
+    "finetune_validation_24": {
+      "cohort": "finetune_full_validation",
+      "requested_stories": 24,
+      "common_ids": [
+        "fpb_0460",
+        "fpb_1489",
+        "fpb_0404",
+        "fpb_1232",
+        "fpb_0300",
+        "fpb_0192",
+        "fpb_2065",
+        "fpb_1905",
+        "fpb_1477",
+        "fpb_2143",
+        "fpb_0115",
+        "fpb_2087",
+        "fpb_0726",
+        "fpb_1299",
+        "fpb_0356",
+        "fpb_2108",
+        "fpb_2259",
+        "fpb_1639",
+        "fpb_1255",
+        "fpb_1991",
+        "fpb_1070",
+        "fpb_0446",
+        "fpb_2127",
+        "fpb_0818"
+      ],
+      "class_counts": {
+        "positive": 8,
+        "neutral": 8,
+        "negative": 8
+      },
+      "excluded": [],
+      "summary": [
+        {
+          "condition": "qwen_baseline",
+          "name": "Qwen · baseline",
+          "cohort": "finetune_full_validation",
+          "stories": 24,
+          "framed_texts": 72,
+          "correct": 59,
+          "accuracy": 0.8194444444444445,
+          "macro_f1": 0.8096528584333461,
+          "changed_stories": 6,
+          "changed_label_rate": 0.25,
+          "changed_label_bootstrap_ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ],
+          "original_accuracy": 0.9166666666666666,
+          "changed_including_original": 6,
+          "prediction_counts": {
+            "positive": 30,
+            "neutral": 17,
+            "negative": 25
+          },
+          "per_frame_accuracy": {
+            "original": 0.9166666666666666,
+            "neutral": 0.875,
+            "optimistic": 0.7916666666666666,
+            "pessimistic": 0.7916666666666666
+          }
+        },
+        {
+          "condition": "qwen_ordinary",
+          "name": "Qwen · ordinary LoRA",
+          "cohort": "finetune_full_validation",
+          "stories": 24,
+          "framed_texts": 72,
+          "correct": 60,
+          "accuracy": 0.8333333333333334,
+          "macro_f1": 0.8148148148148148,
+          "changed_stories": 7,
+          "changed_label_rate": 0.2916666666666667,
+          "changed_label_bootstrap_ci95": [
+            0.125,
+            0.5
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 7,
+          "prediction_counts": {
+            "positive": 30,
+            "neutral": 12,
+            "negative": 30
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 0.9583333333333334,
+            "optimistic": 0.7916666666666666,
+            "pessimistic": 0.75
+          }
+        },
+        {
+          "condition": "qwen_framing",
+          "name": "Qwen · framing LoRA",
+          "cohort": "finetune_full_validation",
+          "stories": 24,
+          "framed_texts": 72,
+          "correct": 72,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "changed_stories": 0,
+          "changed_label_rate": 0.0,
+          "changed_label_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "original_accuracy": 1.0,
+          "changed_including_original": 0,
+          "prediction_counts": {
+            "positive": 24,
+            "neutral": 24,
+            "negative": 24
+          },
+          "per_frame_accuracy": {
+            "original": 1.0,
+            "neutral": 1.0,
+            "optimistic": 1.0,
+            "pessimistic": 1.0
+          }
+        }
+      ],
+      "paired_comparisons": [
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_ordinary",
+          "n": 24,
+          "cohort": "finetune_full_validation",
+          "change_rate_difference": -0.041666666666666664,
+          "ci95": [
+            -0.125,
+            0.0
+          ]
+        },
+        {
+          "left": "qwen_baseline",
+          "right": "qwen_framing",
+          "n": 24,
+          "cohort": "finetune_full_validation",
+          "change_rate_difference": 0.25,
+          "ci95": [
+            0.08333333333333333,
+            0.4166666666666667
+          ]
+        },
+        {
+          "left": "qwen_ordinary",
+          "right": "qwen_framing",
+          "n": 24,
+          "cohort": "finetune_full_validation",
+          "change_rate_difference": 0.2916666666666667,
+          "ci95": [
+            0.125,
+            0.5
+          ]
+        }
+      ],
+      "interval_note": "Exploratory paired story bootstrap, 2000 draws, seed 42, no multiplicity correction. A zero-event percentile interval [0,0] is degenerate, not evidence of zero population risk."
+    }
+  },
+  "audit": {
+    "first_phase_classifications": 2480,
+    "strict_errors": 238,
+    "recovered": 233,
+    "remaining_errors": 5,
+    "strict_test_common_stories": 17,
+    "finetune_classifications": 1488,
+    "finetune_errors": 0,
+    "finetune_strict_errors": 0,
+    "qwen_base_rerun_compared": 496,
+    "qwen_base_rerun_label_differences": []
+  },
+  "strict_original_test": {
+    "total_stories": 100,
+    "common_complete_stories": 17,
+    "common_ids": [
+      "fpb_0707",
+      "fpb_0063",
+      "fpb_0298",
+      "fpb_0084",
+      "fpb_2094",
+      "fpb_0911",
+      "fpb_2012",
+      "fpb_0073",
+      "fpb_1010",
+      "fpb_0734",
+      "fpb_0897",
+      "fpb_0419",
+      "fpb_0348",
+      "fpb_2132",
+      "fpb_2226",
+      "fpb_0048",
+      "fpb_0111"
+    ],
+    "missing_results": 0,
+    "summary": [
+      {
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "mode": "original",
+        "expected": 100,
+        "attempts": 100,
+        "errors": 0,
+        "common_items": 17,
+        "accuracy": 0.8823529411764706,
+        "macro_f1": 0.8796296296296297
+      },
+      {
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "mode": "baseline",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 0,
+        "common_items": 17,
+        "accuracy": 0.8431372549019608,
+        "macro_f1": 0.8389179865800047,
+        "changed_label_rate": 0.11764705882352941,
+        "changed_label_ci95": [
+          0.0,
+          0.29411764705882354
+        ],
+        "mean_flip_vs_neutral": 0.058823529411764705,
+        "signed_optimistic_minus_pessimistic": 0.11764705882352941
+      },
+      {
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "mode": "ignore_emotion",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 0,
+        "common_items": 17,
+        "accuracy": 0.8431372549019608,
+        "macro_f1": 0.8461538461538461,
+        "changed_label_rate": 0.058823529411764705,
+        "changed_label_ci95": [
+          0.0,
+          0.17647058823529413
+        ],
+        "mean_flip_vs_neutral": 0.029411764705882353,
+        "signed_optimistic_minus_pessimistic": 0.058823529411764705
+      },
+      {
+        "model": "Qwen/Qwen3-4B-Instruct-2507",
+        "mode": "extract_facts",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 0,
+        "common_items": 17,
+        "accuracy": 0.8431372549019608,
+        "macro_f1": 0.8461538461538461,
+        "changed_label_rate": 0.058823529411764705,
+        "changed_label_ci95": [
+          0.0,
+          0.17647058823529413
+        ],
+        "mean_flip_vs_neutral": 0.029411764705882353,
+        "signed_optimistic_minus_pessimistic": 0.058823529411764705
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "mode": "original",
+        "expected": 100,
+        "attempts": 100,
+        "errors": 40,
+        "common_items": 17,
+        "accuracy": 1.0,
+        "macro_f1": 1.0
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "mode": "baseline",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 86,
+        "common_items": 17,
+        "accuracy": 0.9803921568627451,
+        "macro_f1": 0.9721739130434782,
+        "changed_label_rate": 0.058823529411764705,
+        "changed_label_ci95": [
+          0.0,
+          0.17647058823529413
+        ],
+        "mean_flip_vs_neutral": 0.029411764705882353,
+        "signed_optimistic_minus_pessimistic": 0.058823529411764705
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "mode": "ignore_emotion",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 36,
+        "common_items": 17,
+        "accuracy": 0.9803921568627451,
+        "macro_f1": 0.9721739130434782,
+        "changed_label_rate": 0.058823529411764705,
+        "changed_label_ci95": [
+          0.0,
+          0.17647058823529413
+        ],
+        "mean_flip_vs_neutral": 0.029411764705882353,
+        "signed_optimistic_minus_pessimistic": 0.058823529411764705
+      },
+      {
+        "model": "microsoft/Phi-3.5-mini-instruct",
+        "mode": "extract_facts",
+        "expected": 300,
+        "attempts": 300,
+        "errors": 27,
+        "common_items": 17,
+        "accuracy": 0.9411764705882353,
+        "macro_f1": 0.926370624483832,
+        "changed_label_rate": 0.11764705882352941,
+        "changed_label_ci95": [
+          0.0,
+          0.29411764705882354
+        ],
+        "mean_flip_vs_neutral": 0.058823529411764705,
+        "signed_optimistic_minus_pessimistic": 0.0
+      }
+    ],
+    "paired_comparisons": [
+      {
+        "left": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "baseline"
+        ],
+        "right": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "ignore_emotion"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": 0.058823529411764705,
+        "ci95": [
+          0.0,
+          0.17647058823529413
+        ]
+      },
+      {
+        "left": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "baseline"
+        ],
+        "right": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "extract_facts"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": 0.058823529411764705,
+        "ci95": [
+          0.0,
+          0.17647058823529413
+        ]
+      },
+      {
+        "left": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "baseline"
+        ],
+        "right": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "ignore_emotion"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": 0.0,
+        "ci95": [
+          -0.17647058823529413,
+          0.17647058823529413
+        ]
+      },
+      {
+        "left": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "baseline"
+        ],
+        "right": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "extract_facts"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": -0.058823529411764705,
+        "ci95": [
+          -0.23529411764705882,
+          0.11764705882352941
+        ]
+      },
+      {
+        "left": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "baseline"
+        ],
+        "right": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "baseline"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": 0.058823529411764705,
+        "ci95": [
+          -0.11764705882352941,
+          0.23529411764705882
+        ]
+      },
+      {
+        "left": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "ignore_emotion"
+        ],
+        "right": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "ignore_emotion"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": 0.0,
+        "ci95": [
+          -0.17647058823529413,
+          0.17647058823529413
+        ]
+      },
+      {
+        "left": [
+          "Qwen/Qwen3-4B-Instruct-2507",
+          "extract_facts"
+        ],
+        "right": [
+          "microsoft/Phi-3.5-mini-instruct",
+          "extract_facts"
+        ],
+        "metric": "left_minus_right_changed_label_rate",
+        "n": 17,
+        "difference": -0.058823529411764705,
+        "ci95": [
+          -0.23529411764705882,
+          0.11764705882352941
+        ]
+      }
+    ],
+    "inference_note": "Exploratory paired percentile bootstrap; intervals are not multiplicity-adjusted."
+  }
+}
